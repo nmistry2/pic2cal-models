@@ -1,0 +1,1373 @@
+# Pic2Cal zero-shot food names (row i = text embedding i). Nutrition per 100 g from USDA FoodData Central survey foods (FNDDS 2021-2023, public domain).
+# columns: name, usda_food, grams (serving, or one piece), kcal, carbs_g, sugar_g, fat_g, protein_g (per 100 g), source, piece (1 = count pieces)
+almonds	Almonds, lightly salted	28	604	20.28	4.69	53.7	20.23	curated	0
+apple	Apple, raw	180	61	14.8	12.08	0.15	0.17	curated	1
+avocado	Avocado, raw	70	160	8.53	0.66	14.66	2.0	curated	0
+bacon	Bacon or side pork, fresh, cooked	8	468	1.7	0.0	35.09	33.92	curated	1
+bagel	Bagel	100	264	52.38	8.43	1.32	10.56	curated	1
+baked potato	Potato, baked, NFS	170	93	21.45	1.69	0.1	1.95	curated	0
+banana	Banana, raw	120	97	22.71	15.8	0.28	0.74	curated	1
+basmati rice	Rice, white, cooked, fat added, NS as to fat type	160	148	27.2	0.05	2.77	2.6	curated	0
+beer	Beer	355	43	3.55	0.0	0.0	0.46	curated	0
+biryani	Biryani with chicken	250	104	13.55	1.88	2.38	7.15	curated	0
+black beans	Black beans, NFS	170	181	22.04	0.3	7.01	8.23	curated	0
+blueberries	Blueberries, raw	75	64	14.57	9.36	0.31	0.7	curated	0
+boiled egg	Egg, whole, boiled or poached	50	143	0.96	0.2	9.96	12.4	curated	1
+broccoli	Broccoli, fresh, cooked, fat added, NS as to fat type	90	63	6.33	1.42	3.0	2.6	curated	0
+brown rice	Rice, brown, cooked, fat added, NS as to fat type	160	138	25.16	0.22	3.12	2.38	curated	0
+brownie	Cookie, brownie, NS as to icing	55	405	63.9	36.61	16.3	4.8	curated	1
+burrito	Burrito, NFS	250	219	23.87	1.68	8.54	11.12	curated	0
+butter	Butter, NFS	10	743	0.06	0.58	82.2	0.85	curated	0
+butter chicken	Chicken curry	240	107	6.54	2.56	6.48	6.48	curated	0
+caesar salad	Caesar salad, with romaine, no dressing	150	77	7.49	1.23	3.41	4.0	curated	0
+cake slice	Cake or cupcake, NFS	100	352	53.6	39.53	14.77	2.84	curated	0
+carrots	Carrots, fresh, cooked, fat added, NS as to fat type	80	72	10.36	4.78	3.0	0.96	curated	0
+chai	Tea, hot, leaf, black	240	1	0.3	0.0	0.0	0.0	curated	0
+chana masala	Chickpeas, NFS	200	211	25.48	4.46	8.91	8.23	curated	0
+chapati	Bread, chappatti or roti	40	299	46.13	2.93	9.2	7.85	curated	1
+cheese slice	Cheese, NFS	20	381	4.33	2.08	31.26	20.7	curated	0
+cheeseburger	Cheeseburger, NFS	230	296	18.71	2.98	16.15	17.87	curated	1
+chicken curry	Chicken curry	240	107	6.54	2.56	6.48	6.48	curated	0
+chicken tikka	Chicken breast, baked, broiled, or roasted with marinade, skin eaten, from raw	120	204	0.31	0.28	10.45	25.32	curated	0
+chicken tikka masala	Chicken curry	240	107	6.54	2.56	6.48	6.48	curated	0
+chicken wings	Chicken wing, baked, broiled, or roasted, from raw	35	252	0.0	0.0	16.74	23.6	curated	1
+chickpeas	Chickpeas, NFS	160	211	25.48	4.46	8.91	8.23	curated	0
+chips	Potato chips, plain	30	532	53.83	0.33	33.98	6.39	curated	0
+chocolate	Chocolate candy	40	535	59.4	51.5	29.66	7.65	curated	0
+coffee	Coffee, brewed	240	1	0.0	0.0	0.02	0.12	curated	0
+coleslaw	Coleslaw	90	117	10.45	7.44	7.98	0.94	curated	0
+cookie	Cookie, NFS	30	492	65.36	32.9	24.72	5.1	curated	1
+corn	Corn, fresh, cooked, fat added, NS as to fat type	90	106	18.11	6.06	3.85	3.17	curated	0
+corn tortilla	Tortilla, corn	26	218	44.64	0.88	2.85	5.7	curated	1
+couscous	Couscous, plain, cooked	150	111	23.11	0.1	0.16	3.77	curated	0
+croissant	Croissant	57	406	45.8	11.26	21.0	8.2	curated	1
+cucumber slices	Cucumber, raw	50	16	2.95	1.67	0.18	0.62	curated	0
+dal	Dal	200	145	19.17	1.71	4.31	8.6	curated	0
+dinner roll	Roll, white, soft	35	279	50.12	7.28	3.91	9.77	curated	1
+donut	Doughnut, cake type, plain	60	434	47.06	18.15	24.93	5.31	curated	1
+falafel	Falafel	17	514	28.96	4.52	41.19	8.28	curated	1
+fish curry	Fish curry	240	93	6.65	2.56	5.42	4.94	curated	0
+french fries	Potato, french fries, NFS	120	225	23.23	0.34	14.07	2.5	curated	0
+french toast	French toast, NFS	65	273	32.34	10.08	11.38	10.36	curated	1
+fried chicken	Chicken wing, fried, coated, from raw	110	289	5.96	0.1	20.24	19.39	curated	0
+fried egg	Egg, whole, fried no added fat	46	143	0.96	0.2	9.93	12.36	curated	1
+fried rice	Rice, fried, NFS	180	174	32.5	0.62	3.19	3.84	curated	0
+fruit salad	Fruit salad, fresh or raw, including citrus fruits, no dressing	150	56	13.48	10.22	0.19	0.71	curated	0
+garden salad	Lettuce, salad with assorted vegetables excluding tomatoes and carrots, no dressing	100	23	4.09	1.55	0.19	1.19	curated	0
+garlic bread	Garlic bread, NFS	45	349	41.64	3.68	16.58	8.34	curated	1
+garlic naan	Bread, naan	90	311	50.23	3.7	7.28	11.09	curated	1
+glass of water	Water, bottled, plain	250	0	0.0	0.0	0.0	0.0	curated	0
+grapes	Grapes, raw	90	83	19.4	16.74	0.2	0.9	curated	0
+green beans	Green beans, fresh, cooked, fat added, NS as to fat type	90	64	7.48	2.36	2.93	2.0	curated	0
+green salad	Mixed salad greens, raw	60	21	3.43	0.97	0.21	1.31	curated	0
+grilled chicken breast	Chicken breast, baked, broiled, or roasted, skin not eaten, from raw	140	161	0.0	0.0	3.52	30.22	curated	0
+grilled fish	Fish, NS as to type, baked or broiled	150	208	0.01	0.01	12.39	23.0	curated	0
+guacamole	Guacamole, NFS	60	155	8.45	0.72	14.18	1.95	curated	0
+gulab jamun	Doughnut holes	40	426	49.52	23.51	22.86	5.52	curated	1
+ham	Ham	60	117	1.58	1.54	3.87	19.04	curated	0
+hamburger	Hamburger, NFS	220	288	20.68	3.0	14.38	17.51	curated	1
+hot dog	Hot dog, NFS	100	310	2.89	1.26	28.0	11.7	curated	1
+hummus	Hummus, plain	60	243	14.9	0.34	17.1	7.35	curated	0
+ice cream	Ice cream, NFS	130	221	26.36	22.86	11.3	3.57	curated	0
+jeera rice	Rice, white, cooked, fat added, NS as to fat type	160	148	27.2	0.05	2.77	2.6	curated	0
+kachumber salad	Cucumber, raw	80	16	2.95	1.67	0.18	0.62	curated	0
+ketchup	Ketchup	15	109	27.1	21.54	0.32	1.08	curated	0
+kheer	Pudding, rice	150	108	18.39	11.59	2.15	3.23	curated	0
+lachha onion salad	Onions, raw	50	38	8.46	5.8	0.08	0.86	curated	0
+lamb curry	Beef curry	240	113	6.53	2.56	6.57	7.57	curated	0
+lasagna	Lasagna with meat	250	139	16.17	3.33	4.97	7.45	curated	0
+lassi	Yogurt, NFS	250	94	10.22	8.05	2.87	6.67	curated	0
+latte	Coffee, Latte	350	43	4.35	4.06	1.61	2.81	curated	0
+lemon wedge	Lemon, raw	10	29	9.32	2.5	0.3	1.1	curated	1
+lime wedge	Lime, raw	8	30	10.54	1.69	0.2	0.7	curated	1
+macaroni and cheese	Macaroni or noodles with cheese	200	223	23.08	2.44	10.5	8.68	curated	0
+mango	Mango, raw	165	60	14.98	13.66	0.38	0.82	curated	0
+mango chutney	Chutney	20	246	60.6	42.68	0.06	0.33	curated	0
+mango lassi	Fruit smoothie, NFS	250	66	11.98	8.91	1.1	2.32	curated	0
+mashed potatoes	Potato, mashed, from fresh, NFS	200	114	17.6	2.13	4.07	2.15	curated	0
+mayonnaise	Mayonnaise, regular	14	680	0.57	0.57	74.85	0.96	curated	0
+meatballs	Meatballs, NS as to type of meat, with sauce	30	186	0.15	0.07	12.02	18.02	curated	1
+milk	Milk, NFS	250	52	4.83	4.88	2.14	3.33	curated	0
+mint chutney	Chutney	20	246	60.6	42.68	0.06	0.33	curated	0
+muffin	Muffin, NFS	110	375	53.0	31.47	16.07	4.49	curated	1
+naan	Bread, naan	90	311	50.23	3.7	7.28	11.09	curated	1
+noodles	Noodles, cooked	180	137	25.01	0.4	2.06	4.51	curated	0
+nuts	Mixed nuts, NFS	30	610	20.9	4.53	53.82	19.59	curated	0
+oatmeal	Oatmeal, NFS	240	76	11.17	0.17	2.63	2.18	curated	0
+omelette	Egg omelet or scrambled egg, no added fat	120	143	0.96	0.2	9.93	12.36	curated	0
+onion salad	Onions, raw	50	38	8.46	5.8	0.08	0.86	curated	0
+orange	Orange, raw	140	50	11.78	8.96	0.14	0.92	curated	1
+orange juice	Orange juice, 100%, NFS	250	47	10.17	8.18	0.34	0.77	curated	0
+pakora	Pakora	25	125	16.24	2.97	4.77	4.92	curated	1
+palak paneer	Palak Paneer	220	101	4.28	1.89	7.02	5.42	curated	0
+pancakes	Pancakes, plain	75	282	35.32	7.05	12.07	7.41	curated	1
+paneer	Cheese, paneer	100	299	22.46	23.33	15.52	15.86	curated	0
+paneer curry	Vegetable curry	220	86	8.81	3.18	5.27	1.6	curated	0
+papad	Papad, grilled or broiled	12	371	59.87	0.0	3.25	25.56	curated	1
+paratha	Bread, paratha	80	326	45.35	4.15	13.2	6.36	curated	1
+pasta with tomato sauce	Pasta with tomato-based sauce and cheese	250	119	14.98	3.54	4.83	3.74	curated	0
+peas	Green peas, fresh, cooked, fat added, NS as to fat type	80	106	14.58	5.72	3.06	5.47	curated	0
+pickle	Pickles, NFS	15	14	1.99	1.28	0.43	0.48	curated	0
+pineapple	Pineapple, raw	120	60	14.09	11.42	0.21	0.46	curated	0
+pita bread	Bread, pita	60	275	55.7	1.3	1.2	9.1	curated	1
+pizza slice	Pizza, cheese, from restaurant or fast food, medium crust	110	266	33.33	3.58	9.69	11.39	curated	1
+popcorn	Popcorn, NFS	30	518	54.99	0.61	30.57	9.13	curated	0
+pork chop	Pork, chop, NS as to fat eaten	150	183	0.0	0.0	7.55	27.5	curated	0
+puri	Bread, puri	30	409	39.23	0.18	24.94	6.84	curated	1
+quesadilla	Quesadilla, NFS	180	316	28.62	2.41	16.21	13.36	curated	0
+quinoa	Quinoa, NS as to fat	150	146	20.22	0.84	5.42	4.2	curated	0
+raita	Yogurt, NFS	80	94	10.22	8.05	2.87	6.67	curated	0
+rajma	Kidney beans, NFS	200	177	21.19	0.3	6.97	8.06	curated	0
+red onion salad with lime	Onions, raw	50	38	8.46	5.8	0.08	0.86	curated	0
+red wine	Wine, red	150	85	2.61	0.62	0.0	0.07	curated	0
+refried beans	Refried beans	130	90	13.55	0.54	2.01	4.98	curated	0
+roast chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	140	192	0.0	0.0	8.8	26.25	curated	0
+roasted potatoes	Potato, roasted, NFS	150	126	20.45	1.62	4.25	1.87	curated	0
+roti	Bread, chappatti or roti	40	299	46.13	2.93	9.2	7.85	curated	1
+salmon fillet	Fish, salmon, baked or broiled	150	274	0.01	0.01	18.4	25.4	curated	0
+salsa	Salsa, NFS	40	34	6.74	3.81	0.19	1.44	curated	0
+samosa	Samosa	60	310	33.16	1.28	17.47	5.14	curated	1
+sandwich	Sandwich, NFS	200	287	33.83	8.88	12.03	12.75	curated	0
+sausage	Sausage, NFS	50	325	1.42	1.09	27.25	18.53	curated	1
+scrambled eggs	Egg omelet or scrambled egg, no added fat	120	143	0.96	0.2	9.93	12.36	curated	0
+shrimp	Shrimp, baked or broiled	85	129	1.14	0.01	5.79	16.92	curated	0
+sliced cucumber and tomato salad	Cucumber, raw	80	16	2.95	1.67	0.18	0.62	curated	0
+sliced onions	Onions, raw	40	38	8.46	5.8	0.08	0.86	curated	0
+smoothie	Fruit smoothie, NFS	300	66	11.98	8.91	1.1	2.32	curated	0
+soda	Soft drink, cola	355	42	10.36	9.94	0.25	0.0	curated	0
+soup	Soup, NFS	250	49	6.09	1.31	1.3	3.51	curated	0
+sour cream	Sour cream, regular	30	196	5.56	3.41	17.99	3.07	curated	0
+spaghetti	Pasta, cooked	180	157	30.68	0.56	0.92	5.76	curated	0
+spinach	Spinach, fresh, cooked, fat added, NS as to fat type	90	59	3.01	0.48	3.68	3.32	curated	0
+steak	Beef, steak, NFS	200	229	0.0	0.0	12.88	27.0	curated	0
+steamed vegetables	Classic mixed vegetables, canned, cooked, fat added, NS as to fat type	90	68	8.59	2.72	3.18	2.06	curated	0
+strawberries	Strawberries, raw	100	36	7.96	4.86	0.22	0.64	curated	0
+sushi	Sushi, NFS	30	94	18.39	2.13	0.67	2.92	curated	1
+sweet potato	Sweet potato, baked, fat added	150	115	17.14	6.0	4.53	1.58	curated	0
+tacos	Taco, NFS	80	246	15.62	0.33	13.56	15.31	curated	1
+tandoori chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	150	192	0.0	0.0	8.8	26.25	curated	0
+tea	Tea, hot, leaf, black	240	1	0.3	0.0	0.0	0.0	curated	0
+toast	Bread, white, toasted	25	293	54.07	5.87	3.94	10.36	curated	1
+tomato slices	Tomatoes, raw	50	20	4.04	2.63	0.31	0.82	curated	0
+tomato soup	Soup, tomato	250	19	3.64	2.01	0.41	0.65	curated	0
+tortilla	Tortilla, flour	45	306	49.38	3.71	7.99	8.2	curated	1
+vegetable curry	Vegetable curry	220	86	8.81	3.18	5.27	1.6	curated	0
+waffles	Waffle, NFS	75	309	48.39	4.41	9.49	7.42	curated	1
+watermelon	Watermelon, raw	150	30	7.55	6.2	0.15	0.61	curated	0
+white bread	Bread, white	28	267	49.2	5.34	3.59	9.43	curated	1
+white rice	Rice, white, cooked, fat added, NS as to fat type	160	148	27.2	0.05	2.77	2.6	curated	0
+white wine	Wine, white	150	82	2.6	0.96	0.0	0.07	curated	0
+yogurt	Yogurt, NFS	150	94	10.22	8.05	2.87	6.67	curated	0
+abalone	Abalone	85	177	7.46	0.0	6.12	21.24	usda	0
+Acorn noodle soup	Soup, noodle, NFS	245	90	10.08	0.62	2.99	5.48	aiy	0
+Afghani burger	Hamburger, NFS	145	288	20.68	3.0	14.38	17.51	aiy	0
+Aguachile	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+alcoholic malt beverage	Alcoholic malt beverage	360	58	0.27	0.0	0.0	0.9	usda	0
+alfredo sauce	Alfredo sauce	65	150	1.77	0.9	15.0	2.12	usda	0
+alfredo sauce with meat	Alfredo sauce with meat	65	171	1.44	0.73	15.34	6.52	usda	0
+alfredo sauce with poultry	Alfredo sauce with poultry	65	156	1.44	0.73	13.6	6.87	usda	0
+alfredo sauce with seafood	Alfredo sauce with seafood	65	145	1.99	0.73	12.46	5.91	usda	0
+Alinazik kebab	Gyro sandwich	200	184	18.78	1.74	6.76	11.24	aiy	0
+Almond biscuit	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+almond butter	Almond butter	32	641	21.11	4.4	52.72	20.67	usda	0
+almond chicken	Almond chicken	181	195	4.46	1.42	13.16	15.66	usda	0
+almond paste	Almond paste	14	458	47.81	36.25	27.74	9.0	usda	0
+aloe vera juice drink	Aloe vera juice drink	128	15	3.75	3.75	0.0	0.0	usda	0
+Aloo gobi	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Aloo paratha	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+Ambrosia	Ambrosia	97	75	16.45	12.81	0.98	0.81	aiy	0
+American fried rice	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+American goulash	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Ammonia cookie	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+Anadama bread	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Angel food cake	Cake, angel food	60	257	58.7	30.51	0.3	6.1	aiy	0
+Angel wings	Chicken nuggets, NFS	80	307	14.93	0.08	20.36	15.92	aiy	0
+anisette toast	Anisette toast	18	373	66.99	28.44	8.38	7.63	usda	0
+Annin tofu	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Apple cake	Cake or cupcake, apple	200	376	52.52	39.48	17.5	2.41	aiy	0
+apple cider	Apple cider	248	46	11.3	9.62	0.13	0.1	usda	0
+Apple crisp	Crisp, apple	125	215	30.18	15.82	9.59	2.81	aiy	0
+Apple dumpling	Fruit, NFS	75	68	16.24	12.0	0.21	0.68	aiy	0
+Apple pie	Pie, apple	150	296	37.55	15.92	15.28	2.7	aiy	0
+apple pie filling	Apple pie filling	130	100	26.1	13.8	0.1	0.1	usda	0
+apple salad with dressing	Apple salad with dressing	69	180	12.2	9.1	14.24	1.45	usda	0
+Apple strudel	Strudel, apple	125	281	37.18	21.1	14.08	1.96	aiy	0
+apricot nectar	Apricot nectar	248	56	13.63	12.79	0.45	0.17	usda	0
+Arctic roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+arepa Dominicana	Arepa Dominicana	115	267	30.47	3.25	14.0	5.66	usda	0
+Arizona cheese crisp	Cheese, NFS	21	381	4.33	2.08	31.26	20.7	aiy	0
+Arroz a la cubana	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Arroz chaufa	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Arroz con pollo	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+artichoke	Artichoke	75	53	11.95	0.99	0.34	2.89	usda	0
+artichoke dip	Artichoke dip	60	331	5.78	2.08	32.67	3.86	usda	0
+atole	Atole	248	86	16.28	13.87	1.54	1.69	usda	0
+atole de avena	Atole de avena	248	83	15.46	13.98	1.58	1.74	usda	0
+atole de chocolate	Atole de chocolate	248	103	20.3	17.24	1.78	1.8	usda	0
+Ayam bakar	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Ayam goreng	Chicken nuggets, NFS	80	307	14.93	0.08	20.36	15.92	aiy	0
+Ayam masak merah	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+bacalaitos fritos	Bacalaitos fritos	85	281	36.1	0.12	8.63	14.43	usda	0
+Bacalhau	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+Bacalhau com natas	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+Bacalhau com todos	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+Bacalhau à Brás	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+Bacalhau à Gomes de Sá	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+Bacalhau à Zé do Pipo	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+bacon biscuit sandwich	Bacon biscuit sandwich	105	382	29.26	3.09	23.2	13.71	usda	0
+bacon bits	Bacon bits	4	476	28.6	0.0	25.9	32.0	usda	0
+Baek-kimchi	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+bagel chips	Bagel chips	18	451	66.36	6.02	15.14	12.34	usda	0
+Bagel dog	Bagel	105	264	52.38	8.43	1.32	10.56	aiy	0
+baked beans	Baked beans	130	105	21.57	8.23	0.89	4.52	usda	0
+Bakewell tart	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Baklava	Baklava	80	440	37.55	12.8	29.34	6.58	aiy	0
+banana chips	Banana chips	40	519	58.4	35.34	33.6	2.3	usda	0
+banana nectar	Banana nectar	248	74	18.01	15.51	0.13	0.26	usda	0
+Banana pudding	Banana pudding	130	160	28.0	19.74	4.26	2.57	aiy	0
+Banana split	Banana split	490	199	32.59	24.17	6.88	2.42	aiy	0
+Banoffee pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+bao bun	Bao bun	100	273	39.78	5.86	7.58	11.17	usda	0
+barbecue chicken	Barbecue chicken	180	167	12.23	9.97	4.64	19.0	usda	0
+barbecue rib sandwich	Barbecue rib sandwich	190	223	26.5	9.05	6.47	13.66	usda	0
+barbecue sauce	Barbecue sauce	34	172	40.77	33.24	0.63	0.82	usda	0
+Barfi	Barfi or Burfi, Indian dessert	45	284	40.43	36.97	11.36	5.42	aiy	0
+barley	Barley	170	139	27.23	0.28	2.74	2.2	usda	0
+Barm cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Basbousa	Basbousa	80	282	43.76	29.79	9.94	4.81	aiy	0
+Bath bun	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+bean cake	Bean cake	32	414	49.88	20.37	21.41	5.8	usda	0
+bean chips	Bean chips	30	448	53.12	1.08	21.58	14.6	usda	0
+Bean pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+beans and brown rice	Beans and brown rice	170	162	24.29	0.28	4.54	6.4	usda	0
+beans and franks	Beans and franks	130	138	17.29	6.17	5.22	6.74	usda	0
+beans and white rice	Beans and white rice	170	164	25.19	0.21	4.21	6.5	usda	0
+bear	Bear	85	257	0.0	0.0	13.28	32.16	usda	0
+Beaten biscuit	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+beaver	Beaver	85	210	0.0	0.0	6.9	34.57	usda	0
+beef and broccoli	Beef and broccoli	163	160	5.09	1.23	10.63	10.43	usda	0
+Beef ball	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Beef bourguignon	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+beef burgundy	Beef burgundy	183	148	4.19	1.45	6.0	18.48	usda	0
+Beef chow fun	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+beef curry	Beef curry	240	113	6.53	2.56	6.57	7.57	usda	0
+beef curry with rice	Beef curry with rice	200	119	15.12	1.56	4.05	5.61	usda	0
+beef egg foo yung	Beef egg foo yung	131	147	4.78	3.05	8.08	13.82	usda	0
+beef jerky	Beef jerky	30	410	11.0	9.0	25.6	33.2	usda	0
+Beef Manhattan	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Beef noodle soup	Soup, noodle, NFS	245	90	10.08	0.62	2.99	5.48	aiy	0
+Beef on weck	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+beef salad	Beef salad	136	261	2.9	2.1	19.32	17.85	usda	0
+beef sausage	Beef sausage	60	341	3.37	1.0	28.7	13.3	usda	0
+beef sausage with cheese	Beef sausage with cheese	60	341	3.75	1.37	28.54	13.65	usda	0
+Beef Stroganoff	Beef stroganoff	192	150	6.21	1.36	9.33	10.06	aiy	0
+beef stroganoff with noodles	Beef stroganoff with noodles	320	129	8.99	1.01	6.8	7.76	usda	0
+beef wellington	Beef wellington	87	368	10.25	0.12	27.43	19.16	usda	0
+beef with gravy	Beef with gravy	183	156	1.58	0.09	7.05	21.56	usda	0
+beef with mushroom sauce	Beef with mushroom sauce	192	163	1.83	0.56	7.54	21.97	usda	0
+beef with soy-based sauce	Beef with soy-based sauce	183	187	3.35	1.05	12.38	15.86	usda	0
+beef with tomato-based sauce	Beef with tomato-based sauce	187	149	1.58	1.06	6.36	21.72	usda	0
+beet juice	Beet juice	248	25	5.91	4.84	0.06	0.72	usda	0
+Beggar's Chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Beignet	Beignet	45	417	53.69	31.09	20.18	5.46	aiy	0
+Bey's Soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Biangbiang noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Bibimbap	Bibimbap, Korean	121	76	8.11	1.52	2.44	5.5	aiy	0
+biryani with chicken	Biryani with chicken	245	104	13.55	1.88	2.38	7.15	usda	0
+biryani with meat	Biryani with meat	245	145	12.19	1.69	6.79	8.5	usda	0
+biryani with vegetables	Biryani with vegetables	215	109	17.91	1.18	3.2	1.93	usda	0
+biscuit with fruit	Biscuit with fruit	45	363	46.47	10.01	17.05	6.7	usda	0
+biscuit with gravy	Biscuit with gravy	220	224	16.98	3.88	14.68	6.2	usda	0
+Biscuits and gravy	Biscuit with gravy	220	224	16.98	3.88	14.68	6.2	aiy	0
+bison	Bison	85	178	0.0	0.0	8.55	25.25	usda	0
+Bisque	Soup, bisque	255	75	5.9	1.9	4.81	2.28	aiy	0
+Black and white cookie	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+black bean salad	Black bean salad	116	94	12.61	3.53	3.85	3.08	usda	0
+black bean sauce	Black bean sauce	32	168	17.36	9.26	8.45	6.28	usda	0
+black beans with meat	Black beans with meat	130	177	19.06	0.36	6.81	10.61	usda	0
+Black bottom pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Black Forest gateau	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Black pepper crab	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Black pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Black sesame soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Blackberry pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+blood sausage	Blood sausage	60	379	1.29	1.29	34.5	14.6	usda	0
+blueberry juice	Blueberry juice	248	42	9.47	6.08	0.2	0.46	usda	0
+Blueberry pie	Pie, blueberry	150	300	37.95	15.49	15.52	2.82	aiy	0
+blueberry pie filling	Blueberry pie filling	130	181	44.38	37.75	0.2	0.41	usda	0
+blueberry syrup	Blueberry syrup	40	341	85.13	53.0	0.0	0.0	usda	0
+Boat noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Bob Andy pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Bolillo	Roll, Mexican, bolillo	117	318	55.77	3.55	5.8	10.65	aiy	0
+Bolo de arroz	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+bologna	Bologna	57	281	6.31	1.97	23.77	10.34	usda	0
+Bologna sandwich	Bologna sandwich on white	115	274	28.49	3.71	13.33	9.87	aiy	0
+bologna sandwich on wheat	Bologna sandwich on wheat	115	272	26.54	3.64	13.53	10.89	usda	0
+bologna sandwich on white	Bologna sandwich on white	115	274	28.49	3.71	13.33	9.87	usda	0
+Bologna sausage	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+Bon bon chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Bookbinder soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Borscht	Soup, borscht	245	20	3.9	2.24	0.37	0.52	aiy	0
+Boston baked beans	Beans, NFS	92	189	23.78	0.31	7.08	8.34	aiy	0
+Boston cream doughnut	Doughnut, NFS	75	426	49.52	23.51	22.86	5.52	aiy	0
+Boston cream pie	Cake, Boston cream pie	115	252	42.9	36.11	8.5	2.4	aiy	0
+Bouillabaisse	Soup, bouillabaisse	255	67	1.59	0.71	3.05	8.25	aiy	0
+brains	Brains	85	150	1.47	0.0	10.45	11.58	usda	0
+Bratwurst	Bratwurst	60	333	2.85	0.0	29.18	13.72	aiy	0
+brazil nuts	Brazil nuts	28	659	11.74	2.33	67.1	14.32	usda	0
+Bread soup	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+bread stuffing	Bread stuffing	100	177	21.71	2.35	8.51	3.14	usda	0
+Breakfast burrito	Burrito, NFS	220	219	23.87	1.68	8.54	11.12	aiy	0
+breakfast pizza with egg	Breakfast pizza with egg	288	292	25.63	2.86	14.5	14.02	usda	0
+Breakfast sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Breakfast sausage	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+breakfast tart	Breakfast tart	70	385	71.83	31.0	9.02	4.01	usda	0
+brioche	Brioche	70	427	36.31	3.12	27.46	8.96	usda	0
+broccoli casserole with noodles	Broccoli casserole with noodles	114	112	15.86	1.34	3.77	3.55	usda	0
+broccoli casserole with rice	Broccoli casserole with rice	114	107	15.06	1.2	3.6	4.14	usda	0
+broccoli slaw salad	Broccoli slaw salad	93	123	10.41	6.32	8.11	1.97	usda	0
+Brunswick stew	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+bruschetta	Bruschetta	43	171	21.32	3.34	7.61	4.29	usda	0
+buckwheat groats	Buckwheat groats	170	118	18.99	0.87	3.97	3.24	usda	0
+Budae jjigae	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Buffalo burger	Hamburger, NFS	145	288	20.68	3.0	14.38	17.51	aiy	0
+buffalo sauce	Buffalo sauce	32	11	0.75	0.12	0.71	1.21	usda	0
+Bulgogi	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Bull roast	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Bundt cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Burmese tofu	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Butter cookie	Cookie, peanut butter	60	473	58.15	28.58	23.82	8.92	aiy	0
+buttermilk	Buttermilk	244	43	4.81	5.36	1.08	3.46	usda	0
+Buttermilk pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Bánh bao	Wonton, dumpling or pot sticker, fried	75	192	14.05	2.92	11.13	8.76	aiy	0
+Cabbage roll	Stuffed cabbage rolls with beef and rice	202	114	8.83	3.45	5.06	8.3	aiy	0
+Cabbage soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+cabbage with ham hocks	Cabbage with ham hocks	150	75	4.9	2.69	2.58	7.75	usda	0
+Cabinet pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Caldo de pollo	Soup, sopa or caldo de pollo	245	55	4.04	1.1	1.58	6.23	aiy	0
+Caldo de queso	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Caldo de siete mares	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Caldo gallego	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Caldo tlalpeño	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Calf's liver and bacon	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+California-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+cantaloupe nectar	Cantaloupe nectar	248	65	15.64	15.55	0.11	0.33	usda	0
+Cantonese seafood soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Caprese salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Caramel	Caramel dip, regular	80	295	48.47	48.54	12.33	1.16	aiy	0
+Carbonara	Pasta with sauce, NFS	250	125	19.15	2.44	2.58	5.86	aiy	0
+caribou	Caribou	85	166	0.0	0.0	4.38	29.53	usda	0
+Carne a la tampiqueña	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carne asada	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carne asada fries	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carne de porco à alentejana	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carne de vinha d'alhos	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carne pizzaiola	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Carnitas	Pork, carnitas	135	271	0.0	0.0	18.33	24.57	aiy	0
+cashew butter	Cashew butter	32	609	30.3	9.09	53.03	12.12	usda	0
+caviar	Caviar	16	264	4.0	0.0	17.9	24.6	usda	0
+celery juice	Celery juice	118	17	3.32	1.34	0.16	0.49	usda	0
+Century egg	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Ceviche	Ceviche	125	63	3.58	1.34	0.76	10.53	aiy	0
+Cha siu bao	Wonton, dumpling or pot sticker, fried	75	192	14.05	2.92	11.13	8.76	aiy	0
+Challah	Bread, egg, Challah	31	287	47.8	1.78	6.0	9.5	aiy	0
+champagne punch	Champagne punch	180	120	11.5	9.52	0.06	0.16	usda	0
+channa Saag	Channa Saag	122	89	8.79	1.81	4.33	4.1	usda	0
+Chantilly cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Char siu	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+Charleston red rice	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+cheese ball	Cheese ball	30	441	4.84	1.74	38.88	17.89	usda	0
+cheese dip	Cheese dip	60	163	7.86	0.29	13.27	3.14	usda	0
+Cheese dog	Macaroni or noodles with cheese and frankfurters or hot dogs	230	209	18.71	3.08	12.25	6.17	aiy	0
+Cheese dream	Cheese, NFS	21	381	4.33	2.08	31.26	20.7	aiy	0
+cheese flavored corn snacks	Cheese flavored corn snacks	35	567	54.54	3.57	36.54	5.46	usda	0
+cheese fondue	Cheese fondue	52	276	1.95	0.53	21.2	19.32	usda	0
+Cheese fries	Potato, french fries, with cheese	130	260	29.76	0.3	14.22	3.33	aiy	0
+cheese pastry puffs	Cheese pastry puffs	70	265	13.4	0.2	19.54	9.3	usda	0
+Cheese sandwich	Cheese sandwich, NFS	102	297	31.89	5.08	13.29	12.46	aiy	0
+cheese sauce	Cheese sauce	32	163	7.86	0.29	13.27	3.14	usda	0
+cheese souffle	Cheese souffle	48	207	6.38	2.44	16.01	9.43	usda	0
+Cheese straw	Cheese, NFS	21	381	4.33	2.08	31.26	20.7	aiy	0
+cheeseburger slider	Cheeseburger slider	80	297	17.9	2.85	16.41	18.09	usda	0
+Cheesecake	Cheesecake, plain	175	399	34.82	26.64	26.52	5.29	aiy	0
+Chelsea bun	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Cherry kebab	Fruit, NFS	75	68	16.24	12.0	0.21	0.68	aiy	0
+Cherry pie	Pie, cherry	150	311	40.93	19.53	15.3	2.95	aiy	0
+cherry pie filling	Cherry pie filling	130	122	28.59	24.96	0.91	0.6	usda	0
+Chess pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+chestnuts	Chestnuts	28	245	52.96	10.6	2.2	3.17	usda	0
+chia seeds	Chia seeds	9	486	42.12	1.55	30.74	16.54	usda	0
+Chicago-style hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+Chicago-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+Chicken and waffles	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Chicken bog	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+chicken cornbread	Chicken cornbread	92	167	9.38	0.24	8.21	13.78	usda	0
+chicken curry with rice	Chicken curry with rice	200	116	15.12	1.56	4.0	4.96	usda	0
+Chicken Divan	Chicken or turkey divan	236	140	4.01	0.95	7.26	15.51	aiy	0
+chicken egg foo yung	Chicken egg foo yung	131	137	4.78	3.05	7.38	12.79	usda	0
+chicken feet	Chicken feet	85	215	0.2	0.0	14.6	19.4	usda	0
+Chicken fingers	Chicken nuggets, NFS	80	307	14.93	0.08	20.36	15.92	aiy	0
+Chicken Française	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Chicken fried bacon	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+Chicken fried steak	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Chicken karahi	Chicken curry	240	107	6.54	2.56	6.48	6.48	aiy	0
+chicken kiev	Chicken kiev	258	280	5.45	0.06	19.21	21.31	usda	0
+Chicken Maryland	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Chicken nugget	Chicken nuggets, NFS	80	307	14.93	0.08	20.36	15.92	aiy	0
+chicken or turkey cacciatore	Chicken or turkey cacciatore	244	174	6.92	1.6	10.62	13.19	usda	0
+chicken or turkey divan	Chicken or turkey divan	236	140	4.01	0.95	7.26	15.51	usda	0
+chicken or turkey fricassee	Chicken or turkey fricassee	244	121	3.54	0.26	7.16	10.68	usda	0
+chicken or turkey hash	Chicken or turkey hash	190	110	8.27	0.94	4.1	9.57	usda	0
+chicken or turkey parmigiana	Chicken or turkey parmigiana	209	174	8.3	1.68	8.34	16.25	usda	0
+chicken or turkey souffle	Chicken or turkey souffle	80	171	5.59	2.23	11.33	11.72	usda	0
+chicken or turkey tetrazzini	Chicken or turkey tetrazzini	307	119	6.96	0.24	4.79	11.96	usda	0
+Chicken paprikash	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Chicken riggies	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+chicken salad sandwich wrap	Chicken salad sandwich wrap	200	269	16.99	2.65	16.56	12.89	usda	0
+chicken salad spread	Chicken salad spread	42	200	7.41	0.0	13.52	11.64	usda	0
+Chicken sandwich	Chicken fillet sandwich, NFS	140	281	27.48	3.07	13.46	12.17	aiy	0
+chicken skin	Chicken skin	30	450	0.0	0.0	40.34	20.19	usda	0
+Chicken Vesuvio	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+chicken with gravy	Chicken with gravy	244	129	1.58	0.09	5.21	18.88	usda	0
+chicken with mole sauce	Chicken with mole sauce	244	137	3.22	2.12	5.58	18.97	usda	0
+Chicken à la King	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+chicory beverage	Chicory beverage	360	7	1.42	0.0	0.0	0.22	usda	0
+Chiffon pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Chilaquiles	Chilaquiles	170	195	14.9	1.12	10.67	10.63	aiy	0
+Chili burger	Hamburger, NFS	145	288	20.68	3.0	14.38	17.51	aiy	0
+Chili con carne	Chili with meat	255	139	2.41	1.37	8.22	13.32	aiy	0
+Chili dog	Chili hot dog, no bun	125	202	7.09	1.35	14.98	10.01	aiy	0
+chili with chicken	Chili with chicken	255	100	2.41	1.37	3.71	14.11	usda	0
+chili with macaroni	Chili with macaroni	255	126	14.35	1.3	3.65	8.99	usda	0
+chili with meat	Chili with meat	255	139	2.41	1.37	8.22	13.32	usda	0
+Chilli crab	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Chimichanga	Chimichanga, meat	190	324	25.76	1.96	18.8	12.08	aiy	0
+Chinese noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+chinese pancake	Chinese pancake	28	207	45.38	0.07	0.38	4.05	usda	0
+Chinese sausage	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+Chinese steamed eggs	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Chips and dip	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+chitterlings	Chitterlings	85	231	0.0	0.0	20.16	12.39	usda	0
+Choco pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Chocolate brownie	Cookie, brownie, NS as to icing	50	405	63.9	36.61	16.3	4.8	aiy	0
+Chocolate chip cookie	Cookie, chocolate chip	60	492	65.36	32.9	24.72	5.1	aiy	0
+chocolate dip	Chocolate dip	60	393	65.31	45.5	13.22	3.33	usda	0
+chocolate hazelnut spread	Chocolate hazelnut spread	40	539	62.36	54.05	29.73	5.41	usda	0
+chocolate milk drink	Chocolate milk drink	248	49	10.68	8.68	0.4	0.64	usda	0
+Chocolate pudding	Pudding, chocolate, NFS	130	142	23.01	17.17	4.6	2.09	aiy	0
+chocolate syrup	Chocolate syrup	40	269	67.21	60.0	0.0	0.0	usda	0
+Chole bhature	Lentil curry	240	111	12.33	3.21	5.65	3.68	aiy	0
+Chorizo	Chorizo	60	341	2.63	0.0	28.1	19.3	aiy	0
+Chow mein	Noodles, chow mein	56	521	51.9	0.25	31.72	10.33	aiy	0
+Chow mein sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Chowder	Soup, Manhattan clam chowder	245	35	5.26	1.22	0.51	2.48	aiy	0
+Chueo-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Churro	Churros	45	419	48.87	23.38	22.21	6.05	aiy	0
+churros	Churros	45	419	48.87	23.38	22.21	6.05	usda	0
+chutney	Chutney	32	246	60.6	42.68	0.06	0.33	usda	0
+Ciabatta Bacon Cheeseburger	Hamburger, NFS	145	288	20.68	3.0	14.38	17.51	aiy	0
+Cincinnati chili	Chili with meat	255	139	2.41	1.37	8.22	13.32	aiy	0
+Cinnamon roll	Roll, sweet, cinnamon bun, no frosting	90	372	50.9	31.73	16.4	6.2	aiy	0
+City chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Clam cake	Clam cake or patty	120	246	6.79	0.49	15.35	19.02	aiy	0
+clam cake or patty	Clam cake or patty	120	246	6.79	0.49	15.35	19.02	usda	0
+Clam chowder	Soup, Manhattan clam chowder	245	35	5.26	1.22	0.51	2.48	aiy	0
+Clams casino	Clams Casino	85	162	10.3	1.8	7.9	11.8	aiy	0
+Claypot chicken rice	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Club sandwich	Club sandwich on white	130	222	23.09	2.62	7.48	15.08	aiy	0
+club sandwich on wheat	Club sandwich on wheat	130	220	21.38	2.56	7.65	15.98	usda	0
+club sandwich on white	Club sandwich on white	130	222	23.09	2.62	7.48	15.08	usda	0
+Cobb salad	Cobb salad, no dressing	105	93	2.65	1.1	4.33	11.32	aiy	0
+Cobbler	Cobbler, apple	125	217	33.56	16.87	8.66	2.05	aiy	0
+Cocido lebaniego	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Cocido madrileño	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Cocido montañés	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Cockle bread	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+cocktail sauce	Cocktail sauce	34	128	28.22	11.83	1.05	1.36	usda	0
+Coconut cake	Cake or cupcake, coconut	200	368	54.52	40.61	15.68	2.5	aiy	0
+coconut milk	Coconut milk	244	31	2.92	2.5	2.08	0.21	usda	0
+Coconut rice	Rice, cooked with coconut milk	150	267	26.55	3.34	17.23	3.57	aiy	0
+coffee substitute	Coffee substitute	360	6	1.3	0.08	0.04	0.1	usda	0
+Coney Island hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+Congee	Congee	255	39	8.4	0.02	0.08	0.8	aiy	0
+Consommé	Soup, broth	240	6	0.24	0.22	0.22	0.89	aiy	0
+Cookie salad	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+Cordon bleu	Veal cordon bleu	229	219	9.34	0.63	9.69	23.66	aiy	0
+corn beverage	Corn beverage	260	44	9.4	0.19	0.21	0.84	usda	0
+Corn chowder	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Corn cookie	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+Corn crab soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Corn dog	Corn dog	88	250	26.96	7.54	12.02	8.57	aiy	0
+corn nuts	Corn nuts	95	446	71.86	0.61	15.64	8.5	usda	0
+Corn pudding	Corn, scalloped or pudding	107	116	14.98	4.63	5.12	4.54	aiy	0
+Corn relish	Relish, corn	15	111	25.7	18.43	0.91	1.7	aiy	0
+corn syrup	Corn syrup	40	283	76.79	76.77	0.2	0.0	usda	0
+Cornbread	Cornbread stuffing	100	179	21.9	0.0	8.8	2.9	aiy	0
+cornbread stuffing	Cornbread stuffing	100	179	21.9	0.0	8.8	2.9	usda	0
+corned beef hash	Corned beef hash	165	164	9.27	0.34	10.24	8.73	usda	0
+corned beef patty	Corned beef patty	100	164	9.27	0.34	10.24	8.73	usda	0
+Cornish game hen	Cornish game hen, cooked, skin eaten	85	257	0.0	0.0	18.06	22.08	aiy	0
+Cottage loaf	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Cottage Pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Cowboy beans	Beans, NFS	92	189	23.78	0.31	7.08	8.34	aiy	0
+crab	Crab	85	83	0.0	0.0	0.74	17.88	usda	0
+Crab cake	Crab, cake	85	214	4.48	0.66	14.97	14.4	aiy	0
+crab cake sandwich	Crab cake sandwich	180	231	19.39	2.22	11.18	12.74	usda	0
+Crab Louie	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+crab salad	Crab salad	104	188	1.27	0.57	15.89	9.4	usda	0
+cracker chips	Cracker chips	18	491	67.26	7.2	21.11	7.95	usda	0
+cranberry sauce	Cranberry sauce	70	159	40.4	31.75	0.15	0.9	usda	0
+cream of rice	Cream of rice	240	69	15.28	0.06	0.09	1.17	usda	0
+Cream pie	Pie, banana cream	150	284	32.35	19.13	16.17	2.42	aiy	0
+Creamed corn	Corn, creamed	125	72	18.13	3.23	0.42	1.74	aiy	0
+Creamed eggs on toast	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+creamsicle	Creamsicle	65	165	32.75	18.46	3.08	1.54	usda	0
+creme brulee	Creme brulee	130	113	17.85	17.86	2.83	4.06	usda	0
+Crispy fried chicken	Chicken nuggets, NFS	80	307	14.93	0.08	20.36	15.92	aiy	0
+Croquette	Ham croquette	105	273	2.6	0.49	20.74	17.97	aiy	0
+Crossing-the-bridge noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+croutons	Croutons	5	465	63.5	4.41	18.3	10.8	usda	0
+Crème brûlée	Custard	130	97	10.97	10.89	3.64	5.08	aiy	0
+Crème caramel	Custard	130	97	10.97	10.89	3.64	5.08	aiy	0
+Crêpe	Crepe, NFS	80	224	22.02	4.48	11.29	8.85	aiy	0
+Cuban sandwich	Cuban sandwich	190	228	16.3	2.46	10.69	15.86	aiy	0
+cucumber and vegetable namasu	Cucumber and vegetable namasu	78	56	12.22	10.78	0.18	0.47	usda	0
+Cucumber soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Cupcake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Curry bread	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+curry sauce	Curry sauce	32	95	5.03	3.37	8.22	1.39	usda	0
+custard	Custard	130	97	10.97	10.89	3.64	5.08	usda	0
+Dagwood sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Dak-bokkeum-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Dak-galbi	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Dal bhat	Lentil curry	240	111	12.33	3.21	5.65	3.68	aiy	0
+Dal makhani	Lentil curry	240	111	12.33	3.21	5.65	3.68	aiy	0
+Dandan noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+date	Date	40	282	75.03	63.35	0.39	2.45	usda	0
+Delmonico steak	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Denver sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Derby pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+dessert dip	Dessert dip	60	249	22.48	22.18	15.05	6.01	usda	0
+dessert pizza	Dessert pizza	108	204	32.38	15.75	7.53	1.84	usda	0
+dessert sauce	Dessert sauce	32	150	19.53	17.15	7.95	0.09	usda	0
+Detroit-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+Devil's food cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Deviled crab	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Deviled egg	Egg, deviled	30	198	1.07	1.07	15.9	11.52	aiy	0
+Dirt cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Dirty macaroni	Pasta with sauce, NFS	250	125	19.15	2.44	2.58	5.86	aiy	0
+Dirty rice	Dirty rice	148	112	17.25	0.87	2.25	5.12	aiy	0
+Doberge cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Dobos torte	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Doenjang-jjigae	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Dong'an chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Doughnut	Doughnut, NFS	75	426	49.52	23.51	22.86	5.52	aiy	0
+doughnut holes	Doughnut holes	15	426	49.52	23.51	22.86	5.52	usda	0
+dragon fruit	Dragon fruit	75	68	16.24	12.0	0.21	0.68	usda	0
+Draw soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+dressing with oysters	Dressing with oysters	80	189	18.4	2.62	10.75	4.95	usda	0
+Dripping cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Drunken noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Duck blood and vermicelli soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Duck rice	Duck, Peking	85	154	6.47	4.41	11.76	5.32	aiy	0
+duck sauce	Duck sauce	32	245	60.66	30.54	0.13	0.36	usda	0
+Dulce de leche	Dulce de leche	150	315	55.35	49.74	7.35	6.84	aiy	0
+Dum Aloo	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Dumpling	Dumpling, no meat	75	125	20.49	1.23	3.37	3.45	aiy	0
+egg burrito	Egg burrito	180	249	20.06	1.75	13.71	10.91	usda	0
+Egg drop soup	Soup, egg drop	245	27	4.29	0.09	0.61	1.16	aiy	0
+egg sandwich on bagel	Egg sandwich on bagel	185	251	31.81	5.36	8.43	11.97	usda	0
+egg sandwich on biscuit	Egg sandwich on biscuit	145	298	21.6	2.34	18.81	10.69	usda	0
+egg sandwich on croissant	Egg sandwich on croissant	135	309	21.35	5.48	19.72	11.45	usda	0
+egg sandwich on griddle/pancake	Egg sandwich on griddle/pancake	115	242	22.81	8.22	13.21	8.32	usda	0
+egg white sandwich	Egg white sandwich	115	166	24.1	2.16	3.62	9.41	usda	0
+eggnog	Eggnog	256	88	8.05	8.05	4.19	4.55	usda	0
+eggplant and meat casserole	Eggplant and meat casserole	152	96	4.67	2.89	5.53	7.11	usda	0
+eggplant dip	Eggplant dip	60	183	8.15	2.81	14.98	4.8	usda	0
+Eggplant Salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Eggs Benedict	Egg, Benedict	155	288	8.48	1.17	22.1	13.81	aiy	0
+Eggs Neptune	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Eggs Sardou	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Empanada	Empanada, NFS	105	291	29.91	2.75	16.0	7.19	aiy	0
+Enchilada	Enchilada, NFS	150	178	14.64	0.79	9.02	10.03	aiy	0
+energy Drink	Energy Drink	496	43	10.23	10.22	0.0	0.46	usda	0
+Enne gai	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Enormous Omelet Sandwich	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Escargot	Escargot	85	158	2.48	0.0	6.91	19.99	aiy	0
+Esterházy torte	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Eve's pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Ezogelin soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Fajita	Fajita, NFS	95	219	17.99	2.44	11.02	11.7	aiy	0
+falafel sandwich	Falafel sandwich	215	265	27.04	2.98	14.76	6.22	usda	0
+Feijoada	Beans, NFS	92	189	23.78	0.31	7.08	8.34	aiy	0
+Figgy pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Fish ball	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+fish curry with rice	Fish curry with rice	200	107	15.19	1.56	3.36	4.03	usda	0
+Fish head curry	Fish curry	240	93	6.65	2.56	5.42	4.94	aiy	0
+fish sauce	Fish sauce	5	35	3.64	3.64	0.01	5.06	usda	0
+Fish slice	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+fish timbale or mousse	Fish timbale or mousse	88	149	1.96	0.92	10.95	10.08	usda	0
+fish with tomato-based sauce	Fish with tomato-based sauce	111	80	1.59	1.06	0.69	16.28	usda	0
+fish wrap sandwich	Fish wrap sandwich	151	262	22.61	1.79	12.44	14.73	usda	0
+Fisherman's soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Flan	Flan	130	178	28.24	28.1	4.94	5.23	aiy	0
+flavored pasta	Flavored pasta	185	87	14.45	0.99	2.21	2.47	usda	0
+flavored rice mixture	Flavored rice mixture	164	127	19.83	0.56	4.26	1.87	usda	0
+flax seeds	Flax seeds	9	545	34.36	1.55	37.28	18.04	usda	0
+flounder with crab stuffing	Flounder with crab stuffing	135	136	5.73	0.85	5.52	15.07	usda	0
+Fool's Gold Loaf	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Fortune cookie	Cookie, fortune	24	378	84.0	45.42	2.7	4.2	aiy	0
+freezer pop	Freezer pop	50	79	19.23	13.66	0.24	0.0	usda	0
+French dip	French dip sandwich	185	184	24.47	2.76	3.47	13.23	aiy	0
+french dip sandwich	French dip sandwich	185	184	24.47	2.76	3.47	13.23	usda	0
+French onion soup	Soup, French onion	245	108	11.84	2.49	4.47	5.45	aiy	0
+french toast sticks	French toast sticks	90	278	40.62	12.86	9.18	7.52	usda	0
+frescavena	Frescavena	248	45	10.59	9.36	0.15	0.25	usda	0
+Fried brain sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+fried broccoli	Fried broccoli	43	223	22.41	0.88	12.88	4.28	usda	0
+fried cauliflower	Fried cauliflower	43	218	21.9	1.08	12.86	4.02	usda	0
+Fried dough	Bread, dough, fried	26	384	44.97	3.55	18.84	9.36	aiy	0
+Fried eggplant	Fried eggplant	110	218	22.33	1.77	12.82	3.66	aiy	0
+Fried fish	Fish, NS as to type, fried	90	269	11.72	0.2	17.23	16.05	aiy	0
+fried green beans	Fried green beans	73	223	22.86	1.25	12.86	4.04	usda	0
+Fried green tomatoes	Fried green tomatoes	90	216	21.78	1.58	12.84	3.68	aiy	0
+Fried ice cream	Ice cream, fried	135	282	32.77	20.9	15.16	3.94	aiy	0
+fried mushrooms	Fried mushrooms	70	222	21.9	1.27	12.91	4.63	usda	0
+fried okra	Fried okra	45	219	22.37	1.42	12.84	3.88	usda	0
+fried onion rings	Fried onion rings	120	352	39.94	4.96	19.82	4.19	usda	0
+Fried pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+fried seafood sandwich	Fried seafood sandwich	180	234	24.67	1.91	9.82	11.32	usda	0
+Fried shrimp	Shrimp, fried	85	218	12.41	0.2	12.94	12.26	aiy	0
+frito pie	Frito pie	150	328	26.32	0.86	20.98	9.96	usda	0
+Frogeye salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Frozen banana	Fruit, NFS	75	68	16.24	12.0	0.21	0.68	aiy	0
+frozen coffee drink	Frozen coffee drink	372	68	13.4	13.16	0.93	1.56	usda	0
+frozen fruit juice bar	Frozen fruit juice bar	80	106	25.4	22.6	0.06	0.81	usda	0
+frozen mocha coffee drink	Frozen mocha coffee drink	372	66	13.07	12.17	0.88	1.51	usda	0
+Frozen yogurt	Frozen yogurt, NFS	175	127	21.6	19.92	3.6	3.0	aiy	0
+frozen yogurt sandwich	Frozen yogurt sandwich	75	204	34.38	24.3	6.25	3.9	usda	0
+fruit butter	Fruit butter	20	173	42.47	35.3	0.3	0.39	usda	0
+fruit flavored drink	Fruit flavored drink	248	64	16.03	15.85	0.0	0.0	usda	0
+fruit juice drink	Fruit juice drink	248	10	2.5	2.5	0.0	0.0	usda	0
+fry sauce	Fry sauce	15	535	7.28	5.74	56.16	0.98	usda	0
+Fudge	Cookie, chocolate or fudge	60	433	72.7	37.43	14.2	6.6	aiy	0
+fudgesicle	Fudgesicle	65	163	29.99	17.47	3.67	2.56	usda	0
+Fufu	Fufu	120	166	33.59	1.1	2.99	1.5	aiy	0
+Fujian red wine chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Funeral potatoes	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+Funnel cake	Funnel cake with sugar	70	353	43.49	15.87	16.57	7.87	aiy	0
+funnel cake with sugar	Funnel cake with sugar	70	353	43.49	15.87	16.57	7.87	usda	0
+Galbi-jjim	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Galbi-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Gamja-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Garlic butter shrimp	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+garlic sauce	Garlic sauce	32	683	2.87	0.62	74.02	1.43	usda	0
+Gazpacho	Soup, gazpacho	245	26	4.49	2.81	0.63	0.81	aiy	0
+gefilte fish	Gefilte fish	125	82	8.74	0.5	0.41	10.39	usda	0
+gelatin dessert	Gelatin dessert	120	60	14.19	13.49	0.0	1.22	usda	0
+gelatin dessert with fruit	Gelatin dessert with fruit	120	56	13.34	12.59	0.01	1.1	usda	0
+gelatin salad with vegetables	Gelatin salad with vegetables	120	61	14.02	11.93	0.02	1.47	usda	0
+general Tso chicken	General Tso chicken	110	295	23.99	11.6	16.36	12.9	usda	0
+Gerber sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+German chocolate cake	Cake or cupcake, German chocolate	200	360	49.94	34.72	17.6	3.7	aiy	0
+gizzard	Gizzard	85	153	0.0	0.0	2.66	30.15	usda	0
+Glamorgan sausage	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+Glorified rice	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+goat	Goat	85	142	0.0	0.0	3.01	26.88	usda	0
+goat milk	Goat milk	244	69	4.45	4.45	4.14	3.56	usda	0
+Golden Opulence Sundae	Ice cream, NFS	135	221	26.36	22.86	11.3	3.57	aiy	0
+Gooey butter cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Gordita	Gordita, with beans	175	207	20.17	0.6	11.81	5.83	aiy	0
+Goulash	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+graham crackers	Graham crackers	18	430	77.66	24.85	10.6	6.69	usda	0
+Grape pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Greek salad	Greek Salad, no dressing	105	48	4.35	1.43	2.26	2.75	aiy	0
+Green bean casserole	Green bean casserole	115	56	7.05	2.03	2.21	1.96	aiy	0
+Green curry	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Grits	Grits, NFS	240	71	12.2	0.1	1.84	1.19	aiy	0
+groundhog	Groundhog	85	159	0.0	0.0	4.34	28.08	usda	0
+guacamole with tomatoes	Guacamole with tomatoes	60	145	8.09	0.87	13.09	1.87	usda	0
+guava nectar	Guava nectar	248	48	13.3	10.15	0.07	0.3	usda	0
+guava paste	Guava paste	20	292	72.56	71.62	0.27	0.1	usda	0
+Guk	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Gulai	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Gumbo	Gumbo with rice	305	89	6.55	1.7	3.43	8.16	aiy	0
+gumbo with rice	Gumbo with rice	305	89	6.55	1.7	3.43	8.16	usda	0
+Gypsy tart	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Gyro	Gyro sandwich	200	184	18.78	1.74	6.76	11.24	aiy	0
+gyro sandwich	Gyro sandwich	200	184	18.78	1.74	6.76	11.24	usda	0
+Haejang-guk	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Hainanese chicken rice	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Hainanese curry rice	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Haleem	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+Ham and cheese sandwich	Ham sandwich on white, with cheese	135	213	22.43	2.77	7.46	14.08	aiy	0
+ham biscuit sandwich	Ham biscuit sandwich	110	322	28.24	3.26	18.1	11.56	usda	0
+ham croquette	Ham croquette	105	273	2.6	0.49	20.74	17.97	usda	0
+ham or pork salad	Ham or pork salad	137	230	2.83	2.06	18.09	13.26	usda	0
+ham salad spread	Ham salad spread	42	216	10.64	0.0	15.53	8.68	usda	0
+ham sandwich on wheat	Ham sandwich on wheat	115	185	23.62	2.69	3.86	13.96	usda	0
+ham sandwich on white	Ham sandwich on white	115	187	25.58	2.76	3.66	12.94	usda	0
+ham sandwich wrap	Ham sandwich wrap	135	230	22.51	2.05	9.38	13.54	usda	0
+ham stroganoff	Ham stroganoff	183	131	5.19	1.9	8.85	7.62	usda	0
+hamburger slider	Hamburger slider	70	288	19.71	2.86	14.72	17.76	usda	0
+Har cheong gai	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+hard cider	Hard cider	360	56	5.92	5.92	0.0	0.0	usda	0
+hard seltzer	Hard seltzer	360	24	0.55	0.0	0.0	0.07	usda	0
+Hasty pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Haupia	Haupia	107	274	23.52	14.72	20.45	1.98	aiy	0
+Hayashi rice	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+hazelnuts	Hazelnuts	28	628	16.7	4.34	60.75	14.95	usda	0
+head cheese	Head cheese	56	157	0.0	0.0	10.9	13.83	usda	0
+heart	Heart	85	164	0.15	0.0	4.69	28.25	usda	0
+hog maws	Hog maws	85	250	0.0	0.0	15.97	26.53	usda	0
+hoisin sauce	Hoisin sauce	16	220	44.08	27.26	3.39	3.31	usda	0
+Hokkien fried rice	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+hollandaise sauce	Hollandaise sauce	32	546	1.03	0.77	57.98	5.4	usda	0
+Home fries	Potato, home fries, NFS	100	197	18.4	1.24	13.03	1.92	aiy	0
+Honey cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+honey mustard dip	Honey mustard dip	60	275	25.16	24.1	18.01	1.77	usda	0
+Hong dou tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+horseradish	Horseradish	5	48	11.29	7.99	0.69	1.18	usda	0
+horseradish sauce	Horseradish sauce	32	503	10.05	8.98	50.89	1.09	usda	0
+Horseshoe sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Hot chicken	Turnover or hot pocket, chicken	105	215	24.49	2.67	8.21	10.71	aiy	0
+Hot dry noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Hot milk cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+hot pepper sauce	Hot pepper sauce	5	12	0.8	0.13	0.76	1.29	usda	0
+Hot pot	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+hot Thai sauce	Hot Thai sauce	5	74	16.58	16.07	0.66	1.03	usda	0
+Hot water corn bread	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Huevos divorciados	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Huevos motuleños	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Huevos rancheros	Huevos rancheros	236	121	8.85	2.26	6.65	6.68	aiy	0
+Hummingbird cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+hunan beef	Hunan beef	163	105	7.29	2.41	5.3	7.08	usda	0
+hush puppy	Hush puppy	66	296	40.21	3.8	13.25	6.16	usda	0
+Hyderabadi biryani	Biryani with meat	245	145	12.19	1.69	6.79	8.5	aiy	0
+Ice cream cake	Ice cream cake	34	283	39.28	31.24	12.67	2.95	aiy	0
+ice cream candy bar	Ice cream candy bar	50	323	30.9	30.0	20.2	4.4	usda	0
+ice cream cookie sandwich	Ice cream cookie sandwich	75	317	43.35	26.45	14.11	4.61	usda	0
+Icebox cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Iced bun	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Idli	Idli	76	128	24.98	1.85	0.35	6.36	aiy	0
+Ikan goreng	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+imitation cheese	Imitation cheese	21	390	1.0	1.0	32.0	25.0	usda	0
+imitation crab meat	Imitation crab meat	85	95	15.0	6.25	0.46	7.62	usda	0
+Injera	Injera, Ethiopian bread	127	93	19.39	1.03	0.68	2.55	aiy	0
+Instant-boiled mutton	Lamb, NS as to cut	60	292	0.0	0.0	20.77	24.32	aiy	0
+Italian beef	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Italian hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+italian Ice	Italian Ice	130	128	32.6	32.6	0.0	0.4	usda	0
+italian sandwich on wheat	Italian sandwich on wheat	165	308	17.53	2.29	18.92	16.42	usda	0
+italian sandwich on white	Italian sandwich on white	165	309	18.9	2.34	18.78	15.7	usda	0
+italian sausage	Italian sausage	60	317	2.15	1.46	26.2	18.2	usda	0
+jam	Jam	20	278	68.86	48.5	0.07	0.37	usda	0
+Jambalaya	Jambalaya with meat and rice	305	161	8.65	0.94	7.97	13.76	aiy	0
+Janchi-guksu	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Japanese curry	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Jello salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+jelly	Jelly	20	266	69.95	51.22	0.02	0.15	usda	0
+Jelly bean	Beans, NFS	92	189	23.78	0.31	7.08	8.34	aiy	0
+Jjigae	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Johnnycake	Johnnycake	49	277	43.82	9.1	7.46	7.98	aiy	0
+Jollof rice	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Jook-sing noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Jókai bean soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Kaeng khae	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Kaeng pa	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Kaeng som	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Kaeng tai pla	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Kai yang	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Kal-guksu	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Kaya toast	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Kentucky jam cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Key lime pie	Pie, key lime	150	322	42.16	35.88	14.92	5.78	aiy	0
+Khanom mo kaeng	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Khao soi	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+kidney	Kidney	85	157	0.0	0.0	4.61	27.05	usda	0
+kidney beans with meat	Kidney beans with meat	130	173	18.33	0.36	6.78	10.46	usda	0
+Kielbasa	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+Kimchi	Kimchi	30	15	2.4	1.06	0.5	1.1	aiy	0
+Kimchi fried rice	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+Kimchi-buchimgae	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+Kimchi-jjigae	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+King cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+knish	Knish	60	345	31.92	0.98	19.73	10.51	usda	0
+knockwurst	Knockwurst	60	307	3.2	0.0	27.7	11.1	usda	0
+Kofta	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+kung Pao beef	Kung Pao beef	121	216	4.55	1.43	14.44	17.93	usda	0
+Kung Pao chicken	Kung pao chicken	121	129	6.87	3.03	6.98	9.76	aiy	0
+kung Pao pork	Kung Pao pork	121	219	4.55	1.43	14.76	16.89	usda	0
+kung Pao shrimp	Kung Pao shrimp	121	173	5.32	1.43	10.74	13.94	usda	0
+Lady Baltimore cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+lamb or mutton loaf	Lamb or mutton loaf	70	192	7.44	4.69	11.58	14.05	usda	0
+Lane cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+lasagna with meat	Lasagna with meat	250	139	16.17	3.33	4.97	7.45	usda	0
+Lasagne	Lasagna with meat	250	139	16.17	3.33	4.97	7.45	aiy	0
+lau lau	Lau lau	135	140	0.0	0.0	8.32	15.25	usda	0
+layer dip	Layer dip	60	146	6.67	1.71	11.33	5.41	usda	0
+Leek soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+leeks	Leeks	85	88	14.74	4.07	3.05	1.57	usda	0
+lefse	Lefse	80	218	36.39	2.31	6.34	4.37	usda	0
+Lemon ice box pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+lemon pie filling	Lemon pie filling	130	354	68.92	62.16	6.93	4.71	usda	0
+lemon-butter sauce	Lemon-butter sauce	32	671	0.74	0.77	74.0	0.8	usda	0
+lentil curry	Lentil curry	240	111	12.33	3.21	5.65	3.68	usda	0
+lentil curry with rice	Lentil curry with rice	200	118	18.6	1.95	3.5	3.28	usda	0
+Lettuce soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+licuado or Batido	Licuado or Batido	324	75	13.15	11.48	1.45	2.33	usda	0
+Limburger sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+lime souffle	Lime souffle	60	328	39.83	37.32	15.02	8.82	usda	0
+Linzer torte	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Liver and onions	Liver, beef or calves, and onions	151	129	6.97	1.78	3.6	16.68	aiy	0
+Liver soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+liverwurst	Liverwurst	56	327	3.1	0.0	28.5	14.5	usda	0
+Lo mai gai	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Lo mein	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+lobster	Lobster	85	97	0.0	0.0	0.95	20.91	usda	0
+lobster gumbo	Lobster gumbo	122	59	4.63	1.78	1.78	6.19	usda	0
+Lobster Newberg	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Lobster roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+lobster salad	Lobster salad	91	187	1.22	0.55	15.4	10.29	usda	0
+Lobster stew	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+lomi salmon	Lomi salmon	117	60	3.31	1.82	1.86	7.55	usda	0
+London bun	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Lung fung soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Luther Burger	Hamburger, NFS	145	288	20.68	3.0	14.38	17.51	aiy	0
+lychee	Lychee	95	66	16.53	15.23	0.44	0.83	usda	0
+macadamia nuts	Macadamia nuts	28	716	12.83	4.14	76.08	7.79	usda	0
+Macaron	Cookie, NFS	60	492	65.36	32.9	24.72	5.1	aiy	0
+Macaroni salad	Macaroni or pasta salad, made with mayonnaise	136	221	24.65	1.85	11.52	4.46	aiy	0
+Macaroni soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Maeun-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Mak-guksu	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Malva pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Malvern pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Mandu-guk	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+mango nectar	Mango nectar	248	51	13.12	12.45	0.06	0.11	usda	0
+Mango pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Mango sticky rice	Fruit, NFS	75	68	16.24	12.0	0.21	0.68	aiy	0
+Maple bacon donut	Doughnut, NFS	75	426	49.52	23.51	22.86	5.52	aiy	0
+Maraca pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Marie biscuit	Marie biscuit	21	406	70.54	21.16	10.58	7.05	aiy	0
+marmalade	Marmalade	20	246	66.3	60.0	0.0	0.3	usda	0
+Marry girl cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Mashed potato	Potato, mashed, NFS	125	114	17.6	2.13	4.07	2.15	aiy	0
+Massaman curry	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+mayonnaise-type salad dressing	Mayonnaise-type salad dressing	10	250	14.78	10.02	21.6	0.65	usda	0
+Mealie bread	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+meat with tomato-based sauce	Meat with tomato-based sauce	187	149	1.58	1.06	6.36	21.72	usda	0
+Meatball	Soup, meatball	245	52	5.53	1.45	2.17	2.65	aiy	0
+meatball sandwich or sub	Meatball sandwich or sub	180	207	21.31	4.65	8.23	11.3	usda	0
+Meatloaf	Meatloaf sandwich	135	217	28.73	5.9	6.15	11.75	aiy	0
+meatloaf sandwich	Meatloaf sandwich	135	217	28.73	5.9	6.15	11.75	usda	0
+melba toast	Melba toast	18	390	76.6	0.94	3.2	12.1	usda	0
+Melt sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Meringue	Cookie, meringue	15	350	81.3	80.58	0.26	5.66	aiy	0
+meringues	Meringues	22	324	75.34	73.06	0.04	7.17	usda	0
+mexican pizza	Mexican pizza	100	249	15.3	0.34	13.94	15.47	usda	0
+michelada	Michelada	225	33	4.05	1.36	0.15	0.66	usda	0
+Michigan hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+Michigan salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Mie kangkung	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Mie kocok	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+milk shake with malt	Milk shake with malt	280	125	13.64	12.04	6.11	3.76	usda	0
+Milk toast	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+millet	Millet	170	118	23.57	0.13	1.0	3.5	usda	0
+mimosa	Mimosa	180	64	6.49	4.67	0.18	0.43	usda	0
+Mince pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Minestrone	Soup, minestrone	245	40	7.3	1.04	0.5	1.71	aiy	0
+miso	Miso	12	198	25.37	6.2	6.01	12.79	usda	0
+miso sauce	Miso sauce	16	429	13.99	12.79	41.0	3.43	usda	0
+Miso soup	Soup, miso or tofu	245	24	2.3	0.77	0.85	2.21	aiy	0
+Mission burrito	Burrito, NFS	220	219	23.87	1.68	8.54	11.12	aiy	0
+Mississippi mud pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+mixed seeds	Mixed seeds	28	580	21.73	2.37	49.61	21.96	usda	0
+mixed vegetable juice	Mixed vegetable juice	123	28	6.3	2.62	0.16	0.72	usda	0
+Miyeok-guk	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+mock chicken legs	Mock chicken legs	85	242	8.04	0.13	13.59	21.54	usda	0
+mole sauce	Mole sauce	32	75	10.77	7.1	3.82	0.98	usda	0
+Monte Cristo sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+moo Goo Gai Pan	Moo Goo Gai Pan	162	69	4.87	2.01	2.44	7.11	usda	0
+Moo shu pork	Moo Shu pork, without Chinese pancake	113	153	4.01	1.76	10.7	10.41	aiy	0
+moose	Moose	85	133	0.0	0.0	0.96	29.04	usda	0
+Mortadella	Mortadella	30	311	3.05	0.0	25.39	16.37	aiy	0
+mousse	Mousse	85	212	16.23	15.1	15.12	4.2	usda	0
+Mozzarella sticks	Mozzarella sticks, breaded, baked, or fried	57	325	25.14	2.36	18.33	14.75	aiy	0
+Muamba chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Mulligan stew	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+multiple meat sandwich wrap	Multiple meat sandwich wrap	165	226	19.61	2.05	10.13	13.38	usda	0
+mussels	Mussels	85	109	4.67	0.0	2.84	15.06	usda	0
+mustard	Mustard	5	69	5.3	1.42	3.38	4.25	usda	0
+Mutton curry	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+Nabak-kimchi	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+Nachos	Nachos, NFS	125	265	23.85	0.39	15.85	7.6	aiy	0
+Nam Khao	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Namasu	Cucumber and vegetable namasu	78	56	12.22	10.78	0.18	0.47	aiy	0
+Nasi bogana	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi campur	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi dagang	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi lemak	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi liwet	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi timbel	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Nasi tumpang	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Natchitoches meat pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+natto	Natto	7	211	12.68	4.89	11.0	19.4	usda	0
+Neapolitan pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+New Haven-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+New York-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+Nihari	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+noodle pudding	Noodle pudding	100	209	31.02	11.08	7.4	5.94	usda	0
+Nuea phat phrik	Pad Thai, NFS	200	154	14.36	4.06	7.5	8.13	aiy	0
+Nut roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+oat milk	Oat milk	244	45	5.37	2.04	2.33	0.66	usda	0
+Octopus	Octopus	85	226	13.39	0.2	12.96	13.25	aiy	0
+Ogbono soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Ohn no khao swè	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Oil noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Okinawa soba	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+olive tapenade	Olive tapenade	32	282	4.17	0.16	30.05	0.73	usda	0
+onion flavored rings	Onion flavored rings	15	499	65.1	4.83	22.6	7.7	usda	0
+Onion ring	Onion flavored rings	15	499	65.1	4.83	22.6	7.7	aiy	0
+Orange chicken	Orange chicken	189	262	22.46	13.6	12.68	14.46	aiy	0
+Ori-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+ostrich	Ostrich	85	174	0.0	0.0	7.01	25.93	usda	0
+Oxtail soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Oxtail stew	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Oyster omelette	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+oyster sauce	Oyster sauce	16	51	10.92	0.0	0.25	1.35	usda	0
+Oysters Rockefeller	Oysters Rockefeller	85	134	9.38	1.23	7.53	7.64	aiy	0
+Pad thai	Pad Thai, NFS	200	154	14.36	4.06	7.5	8.13	aiy	0
+pad Thai with chicken	Pad Thai with chicken	200	154	14.36	4.06	7.5	8.13	usda	0
+pad Thai with meat	Pad Thai with meat	200	160	14.73	4.17	7.92	8.18	usda	0
+pad Thai with seafood	Pad Thai with seafood	200	147	15.05	4.2	6.82	6.84	usda	0
+Paella	Paella, NFS	300	169	15.77	0.67	7.17	9.53	aiy	0
+paella with seafood	Paella with seafood	300	143	16.44	0.92	4.76	8.03	usda	0
+Palóc soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Pan dulce	Pan dulce, NFS	93	371	56.36	14.09	12.2	9.07	aiy	0
+Pancake	Chinese pancake	28	207	45.38	0.07	0.38	4.05	aiy	0
+pancake syrup	Pancake syrup	40	265	69.6	42.0	0.1	0.0	usda	0
+Paneer tikka	Cheese, paneer	123	299	22.46	23.33	15.52	15.86	aiy	0
+Panna cotta	Custard	130	97	10.97	10.89	3.64	5.08	aiy	0
+pannetone	Pannetone	27	325	53.75	17.79	8.39	9.76	usda	0
+papaya nectar	Papaya nectar	248	57	14.51	13.91	0.15	0.17	usda	0
+Parfait	Yogurt parfait, with fruit	150	104	16.08	10.36	2.18	5.25	aiy	0
+Parker House roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Parmigiana	Veal parmigiana	157	204	8.33	1.68	11.92	15.33	aiy	0
+Pasanda	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+passion fruit nectar	Passion fruit nectar	248	69	17.39	17.34	0.06	0.16	usda	0
+Pasta salad	Macaroni or pasta salad, made with mayonnaise	136	221	24.65	1.85	11.52	4.46	aiy	0
+Pastry	Pastry, puff	70	558	45.7	0.75	38.5	7.4	aiy	0
+Patty	Potato patty	80	171	13.49	1.48	11.32	3.89	aiy	0
+pea salad	Pea salad	107	180	10.64	4.9	14.02	2.98	usda	0
+pea salad with cheese	Pea salad with cheese	107	203	9.82	4.44	16.01	5.0	usda	0
+Pea soup	Soup, split pea	255	61	10.59	2.16	0.7	3.55	aiy	0
+peach nectar	Peach nectar	248	49	11.61	12.08	0.57	0.1	usda	0
+Peanut butter	Peanut butter	32	598	22.31	10.49	51.36	22.21	aiy	0
+peanut butter and jelly	Peanut butter and jelly	32	432	46.13	30.86	25.69	11.18	usda	0
+Peanut butter and jelly sandwich	Peanut butter and jelly sandwich, NFS	112	361	45.22	15.0	16.6	11.42	aiy	0
+Peanut butter cookie	Cookie, peanut butter	60	473	58.15	28.58	23.82	8.92	aiy	0
+peanut sauce	Peanut sauce	32	257	22.02	17.07	16.02	6.31	usda	0
+Peanut soup	Soup, peanut	245	88	8.36	2.61	5.29	3.24	aiy	0
+pear nectar	Pear nectar	248	60	15.76	15.16	0.01	0.11	usda	0
+Pecan pie	Pie, pecan	150	449	49.46	31.01	25.25	6.02	aiy	0
+Peking duck	Duck, Peking	85	154	6.47	4.41	11.76	5.32	aiy	0
+pepper steak	Pepper steak	163	145	4.34	1.67	9.12	11.88	usda	0
+Pepperoni	Pepperoni, NFS	56	504	1.18	0.0	46.28	19.25	aiy	0
+Pepperoni roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Persimmon pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+pesto sauce	Pesto sauce	32	580	5.67	0.7	59.17	8.61	usda	0
+Petit gâteau	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Phanaeng curry	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Phat khing	Pad Thai, NFS	200	154	14.36	4.06	7.5	8.13	aiy	0
+Phat phrik khing	Pad Thai, NFS	200	154	14.36	4.06	7.5	8.13	aiy	0
+Phat si-io	Pad Thai, NFS	200	154	14.36	4.06	7.5	8.13	aiy	0
+Pho	Soup, pho, with meat	245	77	5.6	0.46	3.33	5.81	aiy	0
+Pickled cucumber	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+pickled sausage	Pickled sausage	60	314	2.13	1.45	25.99	18.06	usda	0
+Pico de gallo	Salsa, pico de gallo	32	17	3.7	2.13	0.14	0.71	aiy	0
+pie shell	Pie shell	25	508	56.24	4.23	28.59	6.5	usda	0
+Pie tee	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Pie à la Mode	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Pierogi	Pierogi	80	195	29.64	1.75	6.14	5.26	aiy	0
+pig in a blanket	Pig in a blanket	85	310	19.22	2.68	20.85	11.42	usda	0
+Pigs in a blanket	Pig in a blanket	85	310	19.22	2.68	20.85	11.42	aiy	0
+Pilaf	Rice pilaf	155	137	24.08	0.48	3.03	3.29	aiy	0
+pimiento	Pimiento	12	28	6.24	3.32	0.37	1.35	usda	0
+pine nuts	Pine nuts	28	673	13.08	3.59	68.37	13.69	usda	0
+pineapple salad with dressing	Pineapple salad with dressing	184	105	12.79	10.35	5.79	0.5	usda	0
+pinto beans with meat	Pinto beans with meat	130	186	21.07	0.38	6.9	10.73	usda	0
+Pistachio pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+pita chips	Pita chips	60	457	68.26	4.76	15.2	11.79	usda	0
+Pizza bagel	Bagel	105	264	52.38	8.43	1.32	10.56	aiy	0
+pizza rolls	Pizza rolls	85	345	53.39	3.94	10.5	9.19	usda	0
+plantain chips	Plantain chips	38	531	63.84	0.92	29.59	2.28	usda	0
+pocky	Pocky	35	447	51.08	25.0	22.5	10.0	usda	0
+Poke	Poke greens, cooked	75	42	3.01	1.55	2.93	2.24	aiy	0
+polish sausage	Polish sausage	60	337	5.03	2.39	29.68	12.45	usda	0
+popcorn cake	Popcorn cake	18	384	80.1	0.72	3.1	9.7	usda	0
+Popover	Popover	31	268	35.28	4.04	9.2	11.05	aiy	0
+Poppyseed muffin	Muffin, NFS	130	375	53.0	31.47	16.07	4.49	aiy	0
+popsicle	Popsicle	50	79	19.23	13.66	0.24	0.0	usda	0
+Pork and beans	Pork and beans	130	105	21.57	8.23	0.89	4.52	aiy	0
+pork and beef sausage	Pork and beef sausage	60	333	2.4	1.04	27.98	15.92	usda	0
+Pork blood soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Pork Bones	Pork, bones	45	236	0.0	0.0	13.78	26.15	aiy	0
+pork egg foo yung	Pork egg foo yung	131	149	4.78	3.06	8.25	13.29	usda	0
+pork hash	Pork hash	142	186	1.96	0.56	13.66	12.94	usda	0
+Pork jelly	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+pork jerky	Pork jerky	42	412	9.73	9.75	24.73	35.0	usda	0
+Pork roll	Pork, roll	60	329	4.49	0.0	28.39	13.07	aiy	0
+pork sandwich	Pork sandwich	115	226	25.45	2.76	5.47	17.73	usda	0
+pork sausage	Pork sausage	60	325	1.42	1.09	27.25	18.53	usda	0
+pork skin rinds	Pork skin rinds	30	544	0.0	0.0	31.3	61.3	usda	0
+Pork tenderloin sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Portuguese seafood rice	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Pot pie	Pot pie, beef	250	271	23.95	3.33	15.37	8.92	aiy	0
+potato pancake	Potato pancake	70	196	20.64	1.11	10.8	4.47	usda	0
+potato patty	Potato patty	80	171	13.49	1.48	11.32	3.89	usda	0
+Potato salad	Potato salad, German style	88	108	17.17	1.46	3.22	2.92	aiy	0
+Potato skins	Potato skins, NFS	88	199	16.34	1.08	12.4	6.07	aiy	0
+potato skins without topping	Potato skins without topping	88	151	19.53	1.25	7.45	2.12	usda	0
+Potato wedges	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+Potatoes O'Brien	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+Pound cake	Cake, pound	115	353	53.64	33.36	13.96	5.0	aiy	0
+Pozole	Soup, pozole	245	43	4.59	0.98	1.23	3.38	aiy	0
+Prawn ball	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Press cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Princess cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Prosciutto	Ham, prosciutto	57	195	0.3	0.0	8.32	27.8	aiy	0
+puerto Rican pasteles	Puerto Rican pasteles	149	213	17.44	5.6	13.19	7.08	usda	0
+puerto Rican white cheese	Puerto Rican white cheese	64	298	2.96	2.32	23.36	18.88	usda	0
+Puff Puff	Pastry, puff	70	558	45.7	0.75	38.5	7.4	aiy	0
+Pumpkin pie	Pie, pumpkin	150	249	36.34	24.55	9.78	4.76	aiy	0
+Pumpkin-coconut custard	Custard	130	97	10.97	10.89	3.64	5.08	aiy	0
+Punsch-roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Quad City-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+queso Asadero	Queso Asadero	21	297	2.4	0.0	22.1	22.14	usda	0
+queso cotija	Queso cotija	21	351	2.72	0.0	27.24	23.84	usda	0
+queso Fresco	Queso Fresco	21	298	2.96	2.32	23.36	18.88	usda	0
+Quiche	Spinach quiche, meatless	113	299	11.68	1.88	23.51	10.29	aiy	0
+Rab cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+rabbit	Rabbit	85	204	0.0	0.0	8.34	30.14	usda	0
+Rabbit pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Raclette	Cheese, NFS	21	381	4.33	2.08	31.26	20.7	aiy	0
+radish	Radish	58	16	3.4	1.86	0.1	0.68	usda	0
+raisins	Raisins	40	299	79.32	65.18	0.25	3.3	usda	0
+Ramen	Ramen bowl, NFS	245	127	13.95	0.42	4.57	7.13	aiy	0
+ramen bowl with beef	Ramen bowl with beef	245	137	15.4	0.44	5.19	6.81	usda	0
+ramen bowl with chicken	Ramen bowl with chicken	245	126	15.4	0.44	3.86	7.04	usda	0
+ramen bowl with fish	Ramen bowl with fish	245	112	15.4	0.44	2.87	5.78	usda	0
+Ratatouille	Ratatouille	108	67	5.77	3.39	4.73	1.09	aiy	0
+Red beans and rice	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+Red braised pork belly	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+Red curry	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Red velvet cake	Cake or cupcake, red velvet	200	355	54.36	40.23	14.58	2.79	aiy	0
+refried beans with meat	Refried beans with meat	130	99	11.76	0.57	2.51	7.81	usda	0
+Rendang	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+Reuben sandwich	Reuben sandwich	215	282	16.42	3.48	19.43	10.01	aiy	0
+rhubarb	Rhubarb	120	73	17.45	14.4	0.22	0.81	usda	0
+Rhubarb pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Rice and gravy	Beef and rice with gravy	277	137	15.98	0.12	5.12	6.28	aiy	0
+rice cake	Rice cake	18	392	81.1	0.88	4.3	7.1	usda	0
+rice croquette	Rice croquette	62	154	20.08	0.62	6.58	3.35	usda	0
+rice dressing	Rice dressing	125	110	17.61	0.71	3.29	1.98	usda	0
+Rice Krispies Treats	Rice, cooked, NFS	118	129	27.99	0.05	0.28	2.67	aiy	0
+rice milk	Rice milk	244	47	9.17	5.28	0.97	0.28	usda	0
+rice paper	Rice paper	18	323	72.26	0.27	1.11	5.91	usda	0
+rice pilaf	Rice pilaf	155	137	24.08	0.48	3.03	3.29	usda	0
+Rice pudding	Pudding, rice	130	108	18.39	11.59	2.15	3.23	aiy	0
+rice with raisins	Rice with raisins	139	162	32.13	6.49	2.58	2.65	usda	0
+Risotto	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+Roast beef	Beef, roast	60	206	0.0	0.0	9.72	29.08	aiy	0
+Roast beef sandwich	Roast beef sandwich on white	115	194	25.76	2.9	3.64	13.87	aiy	0
+Rogan josh	Beef curry	240	113	6.53	2.56	6.57	7.57	aiy	0
+Rolled oyster	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Rose hip soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Runeberg torte	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Russian tea cake	Tea, hot, leaf, black	360	1	0.3	0.0	0.0	0.0	aiy	0
+Rye bread	Bread, rye	32	259	48.3	3.85	3.3	8.5	aiy	0
+Sabich salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Saffron bun	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Sago soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Sailor sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Salami	Salami, NFS	56	378	0.72	0.26	31.65	21.07	aiy	0
+salami sandwich on wheat	Salami sandwich on wheat	115	319	23.84	2.82	17.34	16.07	usda	0
+salami sandwich on white	Salami sandwich on white	115	321	25.8	2.89	17.14	15.05	usda	0
+Salisbury steak	Salisbury steak with gravy	183	149	6.78	0.26	10.47	6.98	aiy	0
+salisbury steak with gravy	Salisbury steak with gravy	183	149	6.78	0.26	10.47	6.98	usda	0
+salmon cake sandwich	Salmon cake sandwich	180	279	19.37	2.22	15.93	13.86	usda	0
+salmon salad	Salmon salad	104	213	2.73	1.98	17.36	10.82	usda	0
+Salt potatoes	Potato, french fries, NFS	110	225	23.23	0.34	14.07	2.5	aiy	0
+Sambar	Sambar, vegetable stew	124	86	11.77	1.97	2.71	4.33	aiy	0
+Samgye-tang	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Sandwich loaf	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+sandwich spread	Sandwich spread	10	389	22.4	15.18	34.0	0.9	usda	0
+sardine sandwich	Sardine sandwich	135	234	21.87	2.37	7.96	17.87	usda	0
+Sarson da saag	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+sauerkraut	Sauerkraut	30	40	4.16	1.73	2.53	0.9	usda	0
+sausage biscuit sandwich	Sausage biscuit sandwich	110	372	27.21	2.77	24.47	10.66	usda	0
+sausage English muffin sandwich	Sausage English muffin sandwich	125	300	22.81	2.51	17.2	13.48	usda	0
+Sausage gravy	Sausage gravy	60	180	7.65	3.92	13.61	6.78	aiy	0
+sausage griddle/pancake sandwich	Sausage griddle/pancake sandwich	155	278	17.04	6.27	18.69	10.53	usda	0
+Sausage sandwich	Sausage biscuit sandwich	110	372	27.21	2.77	24.47	10.66	aiy	0
+Sausage Stroganoff	Sausage, NFS	60	325	1.42	1.09	27.25	18.53	aiy	0
+sausage with tomato-based sauce	Sausage with tomato-based sauce	186	234	2.58	1.82	19.09	13.28	usda	0
+Scampi	Shrimp scampi	125	192	2.27	0.1	12.98	15.41	aiy	0
+Schnitzel	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+scone	Scone	70	382	48.07	13.4	18.35	6.67	usda	0
+Scotch broth	Soup, broth	240	6	0.24	0.22	0.22	0.89	aiy	0
+Scotch pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Scrapple	Scrapple, cooked	60	227	14.96	0.21	14.76	8.57	aiy	0
+Sea cucumber	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+Seafood birdsnest	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+seafood dip	Seafood dip	60	337	4.2	1.95	32.8	6.18	usda	0
+seafood salad	Seafood salad	104	190	1.25	0.56	15.82	10.12	usda	0
+seafood salad sandwich	Seafood salad sandwich	180	216	17.24	2.15	11.75	9.89	usda	0
+seafood sauce	Seafood sauce	32	203	2.51	0.02	17.45	8.53	usda	0
+seafood souffle	Seafood souffle	80	153	5.56	2.21	9.98	9.94	usda	0
+seafood thermidor	Seafood thermidor	125	251	4.66	2.55	21.16	10.64	usda	0
+Sealed crustless sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Seattle-style hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+Senate bean soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Sesame chicken	Sesame chicken	189	293	26.88	15.98	14.25	14.33	aiy	0
+sesame seeds	Sesame seeds	28	631	11.73	0.48	61.21	20.45	usda	0
+Seven-layer salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Shahi paneer	Vegetable curry	240	86	8.81	3.18	5.27	1.6	aiy	0
+Shaker lemon pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Shami kebab	Gyro sandwich	200	184	18.78	1.74	6.76	11.24	aiy	0
+Shanghai fried noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Shark fin soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Shawarma	Gyro sandwich	200	184	18.78	1.74	6.76	11.24	aiy	0
+She-crab soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+shepherd's pie	Shepherd's pie	250	123	8.72	1.88	6.3	7.64	usda	0
+shirley Temple	Shirley Temple	225	56	14.17	12.55	0.0	0.0	usda	0
+Shoofly pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Shortcake	Cake, strawberry shortcake	175	214	40.09	25.89	4.73	3.31	aiy	0
+Shrimp and grits	Oatmeal, NFS	240	76	11.17	0.17	2.63	2.18	aiy	0
+shrimp chips	Shrimp chips	40	426	59.09	21.43	17.86	7.14	usda	0
+shrimp cocktail	Shrimp cocktail	125	99	7.92	2.96	1.22	13.24	usda	0
+Shrimp Creole	Shrimp creole, with rice	304	123	11.92	0.96	3.64	10.12	aiy	0
+Shrimp DeJonghe	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+shrimp egg foo yung	Shrimp egg foo yung	131	125	5.2	3.07	6.16	11.69	usda	0
+shrimp gumbo	Shrimp gumbo	122	61	4.63	1.78	1.89	6.52	usda	0
+Shrimp Louie	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Shrimp roe noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+shrimp salad	Shrimp salad	91	196	1.27	0.57	16.2	10.68	usda	0
+shrimp scampi	Shrimp scampi	125	192	2.27	0.1	12.98	15.41	usda	0
+shrimp teriyaki	Shrimp teriyaki	113	120	3.34	1.76	1.56	21.62	usda	0
+shrimp toast	Shrimp toast	48	222	12.01	1.4	15.42	8.46	usda	0
+shrimp with crab stuffing	Shrimp with crab stuffing	70	174	6.16	0.33	9.01	16.39	usda	0
+shrimp with lobster sauce	Shrimp with lobster sauce	92	151	2.16	0.8	7.85	16.78	usda	0
+Silver needle noodles	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+simple syrup	Simple syrup	40	184	45.58	45.68	0.15	0.0	usda	0
+Siu yuk	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+Sloppy joe	Sloppy joe, no bun	190	140	5.48	3.81	7.63	12.06	aiy	0
+slush frozen drink	Slush frozen drink	660	28	7.68	7.68	0.02	0.0	usda	0
+Smoked meat	Turkey, light or dark meat, smoked, skin eaten	85	208	0.0	0.0	9.7	28.1	aiy	0
+Snack cake	Snack cake, chocolate	45	399	60.31	37.76	15.93	3.63	aiy	0
+snack mix	Snack mix	60	504	63.11	1.9	25.79	6.87	usda	0
+Snickers salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+snow cone	Snow cone	200	128	32.6	32.6	0.0	0.4	usda	0
+Sonofabitch stew	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+Sonoran hot dog	Hot dog, NFS	57	310	2.89	1.26	28.0	11.7	aiy	0
+Sopaipilla	Sopaipilla, without syrup or honey	70	367	41.46	0.14	20.18	5.79	aiy	0
+Sope	Gordita/sope shell, plain, no filling	47	260	37.2	0.72	11.19	3.85	aiy	0
+sorbet	Sorbet	130	110	27.12	25.78	0.05	0.79	usda	0
+Sorbetes	Sorbet	130	110	27.12	25.78	0.05	0.79	aiy	0
+Sorrel soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Soto	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Soto ayam	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Soto mie	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Soup alla Canavese	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Sour cherry soup	Fruit, NFS	75	68	16.24	12.0	0.21	0.68	aiy	0
+soy chips	Soy chips	28	385	53.15	1.8	7.35	26.5	usda	0
+Soy egg	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+soy nut butter	Soy nut butter	32	613	23.0	7.47	50.01	23.02	usda	0
+soy nuts	Soy nuts	28	469	30.22	4.2	25.4	38.55	usda	0
+soy sauce	Soy sauce	16	53	4.93	0.4	0.57	8.14	usda	0
+Soy sauce chicken	Chicken or turkey and noodles with soy-based sauce	224	157	7.6	0.92	9.02	11.61	aiy	0
+soybean curd	Soybean curd	62	61	1.18	0.7	3.69	7.17	usda	0
+soybean curd cheese	Soybean curd cheese	56	151	6.9	1.6	8.1	12.5	usda	0
+Spaghetti aglio e olio	Pasta with sauce, NFS	250	125	19.15	2.44	2.58	5.86	aiy	0
+Spaghetti alle vongole	Pasta with sauce, NFS	250	125	19.15	2.44	2.58	5.86	aiy	0
+spaghetti sauce	Spaghetti sauce	65	51	8.05	5.5	1.48	1.41	usda	0
+spaghetti sauce with meat	Spaghetti sauce with meat	65	90	6.54	4.47	4.36	5.94	usda	0
+spaghetti sauce with poultry	Spaghetti sauce with poultry	65	75	6.54	4.47	2.62	6.29	usda	0
+spaghetti sauce with seafood	Spaghetti sauce with seafood	65	64	7.09	4.47	1.48	5.33	usda	0
+spam	Spam	57	315	4.6	0.0	26.6	13.4	usda	0
+spam sandwich	Spam sandwich	135	266	27.64	5.13	12.83	10.03	usda	0
+Spanakopita	Spanakopita	90	212	10.35	0.64	15.15	8.27	aiy	0
+Spanish rice	Spanish rice, fat added	182	115	19.65	1.55	2.6	2.87	aiy	0
+spinach and artichoke dip	Spinach and artichoke dip	60	329	5.07	1.52	32.76	4.21	usda	0
+spinach and cheese casserole	Spinach and cheese casserole	100	130	9.86	1.01	7.59	7.05	usda	0
+spinach souffle	Spinach souffle	50	128	7.13	2.48	8.64	5.72	usda	0
+Spoonbread	Spoonbread	94	166	18.55	4.84	7.06	6.68	aiy	0
+Squid	Rice with squid, Puerto Rican style	120	264	29.31	1.1	11.8	8.87	aiy	0
+Squid lū'au	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+Squid tongseng	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+St. Honoré cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+St. Louis-style pizza	Pizza, cheese, from restaurant or fast food, medium crust	238	266	33.33	3.58	9.69	11.39	aiy	0
+St. Paul sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Stack cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Steak de Burgo	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Steak Diane	Steak, NS as to type of meat, NS as to fat eaten	160	230	0.0	0.0	12.99	26.95	aiy	0
+Steak sandwich	Beef, sandwich steak	60	326	0.0	0.0	27.59	18.26	aiy	0
+steak sauce	Steak sauce	17	95	22.04	9.82	0.23	1.25	usda	0
+Steak tartare	Steak tartare	169	216	0.34	0.08	15.6	17.45	aiy	0
+steak teriyaki	Steak teriyaki	183	198	1.94	1.76	8.25	28.86	usda	0
+Steamed clams	Clams, steamed or boiled	85	109	4.52	0.0	1.22	18.57	aiy	0
+stewed potatoes	Stewed potatoes	125	103	16.26	0.96	3.39	1.99	usda	0
+stewed potatoes with tomatoes	Stewed potatoes with tomatoes	125	87	12.89	1.68	3.29	1.71	usda	0
+Stinky tofu	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Stir-fried tomato and scrambled eggs	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+Stottie cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+strawberry drink syrup	Strawberry drink syrup	40	261	65.1	65.0	0.02	0.0	usda	0
+Strudel	Strudel, apple	125	281	37.18	21.1	14.08	1.96	aiy	0
+Stuffed ham	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+stuffed jalapeno pepper	Stuffed jalapeno pepper	100	241	16.5	3.73	15.93	8.82	usda	0
+Stuffed peppers	Stuffed pepper, with meat	99	198	4.23	1.59	15.87	9.2	aiy	0
+Submarine sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Suet pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+sugar cane beverage	Sugar cane beverage	248	74	20.17	20.17	0.0	0.0	usda	0
+sun-dried tomatoes	Sun-dried tomatoes	28	258	55.76	37.59	2.97	14.11	usda	0
+Sundae	Ice cream sundae, NFS	180	243	31.94	23.89	11.16	3.7	aiy	0
+Sundubu-jjigae	Stew, NFS	255	99	6.29	1.57	4.11	8.93	aiy	0
+sushi roll tuna	Sushi roll tuna	180	97	15.3	0.92	0.26	7.4	usda	0
+Sussex pond pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Sweet and sour pork	Sweet and sour pork	170	260	25.5	10.3	13.6	8.88	aiy	0
+sweet and sour sauce	Sweet and sour sauce	32	154	38.22	18.75	0.02	0.27	usda	0
+sweet and sour shrimp	Sweet and sour shrimp	132	172	16.19	8.44	9.22	5.92	usda	0
+sweet potato chips	Sweet potato chips	28	529	56.54	8.78	32.19	2.92	usda	0
+sweet potato paste	Sweet potato paste	20	305	75.14	71.75	0.34	0.49	usda	0
+Sweet potato pie	Pie, sweet potato	150	269	41.08	25.16	9.75	4.96	aiy	0
+Sweet potato soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+sweet potato tots	Sweet potato tots	65	191	37.3	13.52	9.35	2.26	usda	0
+sweetbreads	Sweetbreads	85	124	0.0	0.0	3.08	22.49	usda	0
+Swiss roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Swiss steak	Swiss steak	187	115	3.67	1.19	4.42	15.48	aiy	0
+szechuan beef	Szechuan beef	163	105	7.29	2.41	5.3	7.08	usda	0
+Tabbouleh	Tabbouleh	80	127	9.65	1.34	9.66	1.64	aiy	0
+Taco	Taco, NFS	105	246	15.62	0.33	13.56	15.31	aiy	0
+taco sauce	Taco sauce	9	11	0.72	0.12	0.68	1.16	usda	0
+Tahini	Tahini	28	697	14.18	0.49	62.4	19.71	aiy	0
+Tahu goreng	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Tahu sumedang	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Tahu tek-tek	Tofu and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, with soy-based sauce	163	93	4.4	1.7	6.94	4.21	aiy	0
+Tamale	Tamale, NFS	140	174	15.8	0.46	9.04	7.38	aiy	0
+tamale casserole with meat	Tamale casserole with meat	250	174	15.8	0.46	9.04	7.38	usda	0
+tamarind	Tamarind	2	239	62.5	38.8	0.6	2.8	usda	0
+tamarind drink	Tamarind drink	248	109	27.67	22.28	0.18	0.64	usda	0
+Tapioca pudding	Pudding, tapioca, made from dry mix	130	130	21.69	14.91	3.88	1.95	aiy	0
+Taquito	Taquito, chicken	70	269	31.61	1.6	10.41	12.53	aiy	0
+taro chips	Taro chips	28	498	68.1	3.82	24.9	2.3	usda	0
+Taro dumpling	Wonton, dumpling or pot sticker, fried	75	192	14.05	2.92	11.13	8.76	aiy	0
+Tart	Breakfast tart	70	385	71.83	31.0	9.02	4.01	aiy	0
+tartar sauce	Tartar sauce	28	211	13.3	4.25	16.7	1.0	usda	0
+Tavern sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Tea egg	Tea, hot, leaf, black	360	1	0.3	0.0	0.0	0.0	aiy	0
+Tempura	Vegetable tempura	63	239	20.45	1.49	15.81	3.81	aiy	0
+Teochew porridge	Oatmeal, NFS	240	76	11.17	0.17	2.63	2.18	aiy	0
+teriyaki sauce	Teriyaki sauce	16	89	15.56	14.1	0.02	5.93	usda	0
+Tetrazzini	Chicken or turkey tetrazzini	307	119	6.96	0.24	4.79	11.96	aiy	0
+Thai fried rice	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+thuringer	Thuringer	57	362	3.33	0.85	30.43	17.45	usda	0
+Tipsy cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+tiramisu	Tiramisu	175	353	29.44	18.7	23.86	5.65	usda	0
+Toasted ravioli	Ravioli, NS as to filling, with tomato sauce	250	138	14.61	1.46	5.9	6.92	aiy	0
+Tofu skin roll	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+Tom kha kai	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+Tomato and egg soup	Egg omelet or scrambled egg, NS as to fat	110	185	0.91	0.2	15.0	11.58	aiy	0
+tomato chili sauce	Tomato chili sauce	17	92	19.79	13.33	0.3	2.5	usda	0
+Tomato compote	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+tomato juice cocktail	Tomato juice cocktail	248	22	3.87	2.84	0.31	0.93	usda	0
+tomato sandwich on wheat	Tomato sandwich on wheat	120	199	24.67	3.92	6.99	9.44	usda	0
+tomato sandwich on white	Tomato sandwich on white	120	201	26.54	3.99	6.8	8.46	usda	0
+tongue	Tongue	85	282	0.0	0.0	22.12	19.14	usda	0
+Tonkatsu	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+topping from cheese pizza	Topping from cheese pizza	80	230	7.62	4.38	14.67	16.86	usda	0
+topping from meat pizza	Topping from meat pizza	82	321	5.65	3.2	24.52	19.19	usda	0
+topping from vegetable pizza	Topping from vegetable pizza	98	247	12.18	5.75	15.61	15.59	usda	0
+Tostada	Taco or tostada salad with meat	225	179	16.49	1.8	9.32	7.45	aiy	0
+Toyga soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+trail mix with chocolate	Trail mix with chocolate	28	503	48.27	34.85	32.26	11.65	usda	0
+trail mix with nuts	Trail mix with nuts	28	604	21.07	4.1	52.98	20.06	usda	0
+Treacle tart	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+Tres leches cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Trifle	Trifle	73	169	23.24	15.76	7.15	3.52	aiy	0
+Tripe	Tripe	85	89	0.0	0.0	3.85	12.6	aiy	0
+Tripe soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+tuna cake or patty	Tuna cake or patty	120	206	2.65	0.49	14.92	15.33	usda	0
+Tuna casserole	Tuna noodle casserole with mushroom sauce	280	139	13.92	1.14	5.18	9.02	aiy	0
+Tuna fish sandwich	Sandwich, NFS	115	287	33.83	8.88	12.03	12.75	aiy	0
+Tuna pot	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+tuna salad sandwich wrap	Tuna salad sandwich wrap	200	244	16.99	2.64	14.82	10.59	usda	0
+tuna salad with cheese	Tuna salad with cheese	119	214	2.85	1.91	17.58	11.33	usda	0
+tuna salad with egg	Tuna salad with egg	119	190	2.74	1.99	15.4	10.28	usda	0
+Turkey Devonshire	Turkey, NFS	85	139	0.0	0.0	2.06	28.81	aiy	0
+turkey or chicken sausage	Turkey or chicken sausage	60	193	1.09	0.0	12.24	19.65	usda	0
+turkey sandwich on wheat	Turkey sandwich on wheat	115	187	24.56	3.13	3.88	13.05	usda	0
+turkey sandwich on white	Turkey sandwich on white	115	189	26.51	3.2	3.68	12.03	usda	0
+turkey sandwich wrap	Turkey sandwich wrap	135	232	23.3	2.42	9.4	12.77	usda	0
+turkey with gravy	Turkey with gravy	244	125	1.58	0.09	3.46	20.46	usda	0
+turnover or lean pocket	Turnover or lean pocket	105	208	24.38	2.85	7.5	10.61	usda	0
+Turtle soup	Soup, NFS	245	49	6.09	1.31	1.3	3.51	aiy	0
+Twice-cooked pork	Pork, NFS	60	192	0.0	0.0	8.67	27.14	aiy	0
+tzatziki dip	Tzatziki dip	60	91	4.1	2.5	6.0	5.22	usda	0
+Udon	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Upma	Upma	170	87	13.81	1.61	2.64	1.98	aiy	0
+Utica greens	Raw vegetable, NFS	60	30	5.83	2.53	0.26	1.19	aiy	0
+vada	Vada	60	266	33.25	1.31	9.73	12.75	usda	0
+Veal	Veal, chop	90	158	0.07	0.0	4.4	29.51	aiy	0
+veal cordon bleu	Veal cordon bleu	229	219	9.34	0.63	9.69	23.66	usda	0
+veal Marsala	Veal Marsala	96	175	6.74	0.51	8.54	17.82	usda	0
+veal parmigiana	Veal parmigiana	157	204	8.33	1.68	11.92	15.33	usda	0
+veal scallopini	Veal scallopini	105	241	1.47	0.57	17.47	18.71	usda	0
+Veda bread	Roll, white, soft	43	279	50.12	7.28	3.91	9.77	aiy	0
+vegan mayonnaise	Vegan mayonnaise	9	232	16.0	6.0	19.2	0.3	usda	0
+vegetable chips	Vegetable chips	30	495	59.2	6.9	26.56	4.72	usda	0
+vegetable curry with rice	Vegetable curry with rice	200	103	16.48	1.93	3.27	2.03	usda	0
+vegetable sandwich on wheat	Vegetable sandwich on wheat	165	119	20.14	3.95	2.25	4.67	usda	0
+vegetable sandwich on white	Vegetable sandwich on white	165	120	21.53	4.0	2.11	3.94	usda	0
+vegetable sandwich wrap	Vegetable sandwich wrap	165	160	19.71	3.33	6.55	5.42	usda	0
+vegetable smoothie	Vegetable smoothie	324	89	5.84	2.57	6.63	2.75	usda	0
+vegetable tempura	Vegetable tempura	63	239	20.45	1.49	15.81	3.81	usda	0
+vegetarian stew	Vegetarian stew	185	33	3.12	1.61	2.15	0.67	usda	0
+vegetarian stroganoff	Vegetarian stroganoff	94	167	11.78	1.79	10.03	7.69	usda	0
+Veggie burger	Veggie burger, on bun	160	224	30.82	3.94	5.2	12.96	aiy	0
+venison sausage	Venison sausage	35	312	0.0	0.0	25.08	20.23	usda	0
+venison/deer jerky	Venison/deer jerky	47	398	14.72	14.75	22.41	32.2	usda	0
+vinegar	Vinegar	30	21	0.93	0.4	0.0	0.0	usda	0
+Waffle	Waffle, NFS	75	309	48.39	4.41	9.49	7.42	aiy	0
+Waldorf pudding	Pudding, flavors other than chocolate, NFS	130	130	22.6	16.97	3.78	1.45	aiy	0
+Waldorf salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+wasabi paste	Wasabi paste	5	292	46.13	13.2	10.9	2.23	usda	0
+wasabi peas	Wasabi peas	30	432	62.2	14.11	14.11	14.11	usda	0
+water Chesnut	Water Chesnut	79	78	19.22	3.84	0.09	1.38	usda	0
+Watergate salad	Cabbage salad, NFS	110	45	8.93	5.0	0.8	0.79	aiy	0
+Welsh cake	Cake or cupcake, NFS	175	352	53.6	39.53	14.77	2.84	aiy	0
+Welsh rarebit	Welsh rarebit	22	165	6.32	4.21	12.26	7.5	aiy	0
+Wenchang chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+whipped topping	Whipped topping	19	318	23.05	23.05	25.31	1.25	usda	0
+White boiled shrimp	Shrimp, NFS	85	146	4.9	0.07	6.67	15.46	aiy	0
+White cut chicken	Chicken breast, baked, broiled, or roasted, skin eaten, from raw	130	192	0.0	0.0	8.8	26.25	aiy	0
+white sauce or gravy	White sauce or gravy	60	144	9.21	4.63	10.2	3.84	usda	0
+Whoopie pie	Pie, NFS	150	296	37.55	15.92	15.28	2.7	aiy	0
+wild pig	Wild pig	85	159	0.0	0.0	4.34	28.08	usda	0
+wine cooler	Wine cooler	135	68	10.07	9.77	0.0	0.0	usda	0
+wine spritzer	Wine spritzer	180	49	1.62	0.47	0.0	0.04	usda	0
+Wonton	Crackers, wonton	18	521	51.9	0.25	31.72	10.33	aiy	0
+Wonton noodles	Wonton, dumpling or pot sticker, fried	75	192	14.05	2.92	11.13	8.76	aiy	0
+worcestershire sauce	Worcestershire sauce	5	77	19.17	10.03	0.0	0.0	usda	0
+Wrap	Sandwich wrap, NFS	140	232	23.3	2.42	9.4	12.77	aiy	0
+Yaka mein	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Yaki udon	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Yangzhou fried rice	Rice, fried, NFS	198	174	32.5	0.62	3.19	3.84	aiy	0
+yeast extract spread	Yeast extract spread	9	185	20.42	1.6	0.9	23.88	usda	0
+Yi mein	Lo mein, NFS	200	121	20.16	2.63	2.35	4.77	aiy	0
+Yin Yang fish	Fish, NFS	90	238	6.64	0.12	14.52	19.32	aiy	0
+yogurt tube	Yogurt tube	75	81	13.68	11.4	1.03	4.34	usda	0
+yokan	Yokan	113	133	30.63	24.72	0.24	2.4	usda	0
+yuca fries	Yuca fries	70	269	34.72	1.55	13.94	1.24	usda	0
+Zhangcha duck	Duck, Peking	85	154	6.47	4.41	11.76	5.32	aiy	0
+zwieback toast	Zwieback toast	18	426	74.2	12.5	9.7	10.1	usda	0

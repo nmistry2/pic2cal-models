@@ -13,7 +13,11 @@ and the app looks up calories and macros in USDA FoodData Central (FNDDS, public
 | `slimsam50_decoder_int8.tflite` | SlimSAM prompt encoder + mask decoder, one positive click, best of 3 masks | embeddings + click `[1,1,1,2]` (x,y in 1024 space) → mask logits `[1,256,256]`, IoU score `[1]` | Apache-2.0 |
 | `clip_vitb16_laion2b_int8.tflite` | OpenCLIP ViT-B/16 image tower, `laion2b_s34b_b88k` | `[1,3,224,224]` CLIP-normalised → L2-normalised embedding `[1,512]` | MIT (OpenCLIP) |
 
-All three are int8 weight-only (dynamic range) quantised with ai-edge-quantizer. SHA-256 sums
+`food_text_b16.f16` holds the CLIP text embeddings (fp16, 512 per row) of every food in
+`food_vocab.tsv` (same order), followed by 13 food-gate prompts. The app ships the same
+`food_vocab.tsv`; rebuild both together.
+
+All three models are int8 weight-only (dynamic range) quantised with ai-edge-quantizer. SHA-256 sums
 are in `plate-scanner/v1/SHA256SUMS`; the app checks them after download.
 
 `tools/` has the scripts that made them (conversion with litert-torch, the food list and text
