@@ -1,0 +1,159 @@
+# display name | USDA query (=exact USDA name) | grams per serving or piece | piece (1 = count pieces)
+naan | bread naan | 90 | 1
+garlic naan | bread naan | 90 | 1
+roti | bread chappatti roti | 40 | 1
+chapati | bread chappatti roti | 40 | 1
+paratha | bread paratha | 80 | 1
+puri | bread puri | 30 | 1
+pita bread | bread pita | 60 | 1
+tortilla | tortilla flour | 45 | 1
+corn tortilla | tortilla corn | 26 | 1
+white bread | bread white | 28 | 1
+toast | bread white toasted | 25 | 1
+garlic bread | garlic bread | 45 | 1
+dinner roll | roll white soft | 35 | 1
+bagel | bagel | 100 | 1
+croissant | croissant | 57 | 1
+white rice | rice white cooked | 160 | 0
+brown rice | rice brown cooked | 160 | 0
+fried rice | rice fried | 180 | 0
+jeera rice | rice white cooked fat added | 160 | 0
+biryani | biryani with chicken | 250 | 0
+basmati rice | rice white cooked | 160 | 0
+quinoa | =Quinoa, NS as to fat | 150 | 0
+couscous | couscous plain cooked | 150 | 0
+noodles | noodles cooked | 180 | 0
+spaghetti | =Pasta, cooked | 180 | 0
+pasta with tomato sauce | pasta with tomato-based sauce | 250 | 0
+mashed potatoes | potato mashed | 200 | 0
+french fries | potato french fries | 120 | 0
+baked potato | potato baked | 170 | 0
+roasted potatoes | potato roasted | 150 | 0
+sweet potato | sweet potato baked | 150 | 0
+onion salad | onions raw | 50 | 0
+sliced onions | onions raw | 40 | 0
+lemon wedge | lemon raw | 10 | 1
+lime wedge | lime raw | 8 | 1
+cucumber slices | cucumber raw | 50 | 0
+tomato slices | tomatoes raw | 50 | 0
+green salad | mixed salad greens raw | 60 | 0
+garden salad | lettuce salad with assorted vegetables | 100 | 0
+caesar salad | caesar salad | 150 | 0
+coleslaw | coleslaw | 90 | 0
+raita | yogurt plain | 80 | 0
+yogurt | yogurt plain | 150 | 0
+mint chutney | chutney | 20 | 0
+mango chutney | chutney | 20 | 0
+pickle | pickles | 15 | 0
+papad | papad | 12 | 1
+dal | dal | 200 | 0
+chana masala | chickpeas | 200 | 0
+chickpeas | chickpeas | 160 | 0
+rajma | kidney beans | 200 | 0
+black beans | black beans | 170 | 0
+refried beans | =Refried beans | 130 | 0
+hummus | hummus | 60 | 0
+falafel | falafel | 17 | 1
+butter chicken | chicken curry | 240 | 0
+chicken curry | chicken curry | 240 | 0
+chicken tikka masala | chicken curry | 240 | 0
+tandoori chicken | chicken breast baked broiled roasted skin eaten | 150 | 0
+chicken tikka | chicken breast baked broiled roasted marinade | 120 | 0
+paneer curry | vegetable curry | 220 | 0
+palak paneer | =Palak Paneer | 220 | 0
+paneer | cheese paneer | 100 | 0
+vegetable curry | vegetable curry | 220 | 0
+lamb curry | beef curry | 240 | 0
+fish curry | fish curry | 240 | 0
+samosa | samosa | 60 | 1
+pakora | pakora | 25 | 1
+grilled chicken breast | chicken breast baked broiled roasted skin not eaten | 140 | 0
+fried chicken | =Chicken wing, fried, coated, from raw | 110 | 0
+chicken wings | =Chicken wing, baked, broiled, or roasted, from raw | 35 | 1
+roast chicken | chicken breast roasted skin eaten | 140 | 0
+steak | beef steak | 200 | 0
+hamburger | hamburger | 220 | 1
+cheeseburger | cheeseburger | 230 | 1
+hot dog | hot dog | 100 | 1
+bacon | =Bacon or side pork, fresh, cooked | 8 | 1
+sausage | sausage | 50 | 1
+pork chop | pork chop | 150 | 0
+ham | ham | 60 | 0
+meatballs | =Meatballs, NS as to type of meat, with sauce | 30 | 1
+salmon fillet | fish salmon baked | 150 | 0
+grilled fish | fish baked | 150 | 0
+shrimp | =Shrimp, baked or broiled | 85 | 0
+sushi | sushi | 30 | 1
+fried egg | egg whole fried | 46 | 1
+scrambled eggs | egg scrambled | 120 | 0
+boiled egg | egg whole boiled | 50 | 1
+omelette | egg omelet | 120 | 0
+pizza slice | =Pizza, cheese, from restaurant or fast food, medium crust | 110 | 1
+sandwich | sandwich | 200 | 0
+burrito | burrito | 250 | 0
+tacos | taco | 80 | 1
+quesadilla | quesadilla | 180 | 0
+lasagna | lasagna | 250 | 0
+macaroni and cheese | macaroni cheese | 200 | 0
+soup | soup | 250 | 0
+tomato soup | soup tomato | 250 | 0
+broccoli | broccoli cooked | 90 | 0
+steamed vegetables | mixed vegetables cooked | 90 | 0
+carrots | carrots cooked | 80 | 0
+green beans | green beans cooked | 90 | 0
+corn | corn cooked | 90 | 0
+peas | peas cooked | 80 | 0
+spinach | spinach cooked | 90 | 0
+avocado | avocado raw | 70 | 0
+guacamole | guacamole | 60 | 0
+salsa | salsa | 40 | 0
+ketchup | ketchup | 15 | 0
+mayonnaise | mayonnaise | 14 | 0
+sour cream | sour cream | 30 | 0
+butter | butter | 10 | 0
+cheese slice | cheese | 20 | 0
+apple | apple raw | 180 | 1
+banana | banana raw | 120 | 1
+orange | orange raw | 140 | 1
+grapes | grapes raw | 90 | 0
+strawberries | strawberries raw | 100 | 0
+blueberries | blueberries raw | 75 | 0
+watermelon | watermelon raw | 150 | 0
+mango | mango raw | 165 | 0
+pineapple | pineapple raw | 120 | 0
+fruit salad | =Fruit salad, fresh or raw, including citrus fruits, no dressing | 150 | 0
+oatmeal | oatmeal | 240 | 0
+pancakes | =Pancakes, plain | 75 | 1
+waffles | waffle | 75 | 1
+french toast | french toast | 65 | 1
+muffin | muffin | 110 | 1
+donut | =Doughnut, cake type, plain | 60 | 1
+cookie | =Cookie, NFS | 30 | 1
+brownie | brownie | 55 | 1
+cake slice | =Cake or cupcake, NFS | 100 | 0
+ice cream | =Ice cream, NFS | 130 | 0
+gulab jamun | =Doughnut holes | 40 | 1
+kheer | =Pudding, rice | 150 | 0
+chocolate | =Chocolate candy | 40 | 0
+nuts | =Mixed nuts, NFS | 30 | 0
+almonds | =Almonds, lightly salted | 28 | 0
+chips | =Potato chips, plain | 30 | 0
+popcorn | =Popcorn, NFS | 30 | 0
+glass of water | =Water, bottled, plain | 250 | 0
+coffee | coffee brewed | 240 | 0
+latte | =Coffee, Latte | 350 | 0
+tea | =Tea, hot, leaf, black | 240 | 0
+chai | =Tea, hot, leaf, black | 240 | 0
+orange juice | orange juice | 250 | 0
+milk | =Milk, NFS | 250 | 0
+soda | =Soft drink, cola | 355 | 0
+beer | =Beer | 355 | 0
+red wine | =Wine, red | 150 | 0
+white wine | =Wine, white | 150 | 0
+smoothie | =Fruit smoothie, NFS | 300 | 0
+lassi | =Yogurt, NFS | 250 | 0
+mango lassi | =Fruit smoothie, NFS | 250 | 0
+red onion salad with lime | onions raw | 50 | 0
+lachha onion salad | onions raw | 50 | 0
+kachumber salad | cucumber raw | 80 | 0
+sliced cucumber and tomato salad | cucumber raw | 80 | 0
